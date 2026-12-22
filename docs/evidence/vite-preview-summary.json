@@ -1,0 +1,1913 @@
+{
+  "harness": "tests/e2e.mjs",
+  "version": 1,
+  "startedAt": "2026-12-22T06:37:16.515Z",
+  "label": "vite-preview",
+  "mode": "external-base",
+  "baseUrl": "http://127.0.0.1:8224/",
+  "outDir": "C:\\Users\\Administrator\\test\\水上市场\\tests\\output\\vite-preview",
+  "env": {
+    "node": "v22.23.2",
+    "platform": "win32",
+    "arch": "x64",
+    "playwrightCore": "1.66.1",
+    "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "chromeVersion": "159.0.8154.108",
+    "headless": true,
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai"
+  },
+  "counts": {
+    "total": 71,
+    "passed": 71,
+    "failed": 0
+  },
+  "result": "PASS",
+  "checks": [
+    {
+      "id": "desktop.start.ready",
+      "ok": true,
+      "expected": {
+        "ariaBusy": "false",
+        "btnDisabled": false,
+        "btnLabelIncludes": "开始游市"
+      },
+      "actual": {
+        "ariaBusy": "false",
+        "btnDisabled": false,
+        "btnLabel": "开始游市"
+      }
+    },
+    {
+      "id": "desktop.start.title",
+      "ok": true,
+      "expected": "萤湾水市 · 归潮夜",
+      "actual": "萤湾水市 · 归潮夜"
+    },
+    {
+      "id": "desktop.start.viewport",
+      "ok": true,
+      "expected": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "devicePixelRatio": 1
+      },
+      "actual": {
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "id": "desktop.start.overlayCoversViewport",
+      "ok": true,
+      "expected": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "actual": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "id": "desktop.start.content",
+      "ok": true,
+      "expected": "title label 萤湾水市 · 归潮夜; four tips incl. WASD / T",
+      "actual": {
+        "title": "萤湾水市 · 归潮夜",
+        "tips": [
+          "WASD 漫步水市",
+          "E 交谈互动",
+          "M 翻看手记",
+          "T 切换昼夜"
+        ]
+      }
+    },
+    {
+      "id": "desktop.start.storage.clean",
+      "ok": true,
+      "expected": {
+        "money": 36,
+        "met": [],
+        "cake": false
+      },
+      "actual": {
+        "money": 36,
+        "met": [],
+        "cake": false
+      }
+    },
+    {
+      "id": "screenshot.start-1440.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.game.startTransition",
+      "ok": true,
+      "expected": {
+        "startHidden": true,
+        "startClass": "no leaving",
+        "stageClass": ""
+      },
+      "actual": {
+        "startHidden": true,
+        "startClass": "",
+        "stageClass": ""
+      }
+    },
+    {
+      "id": "desktop.game.hud.locationTime",
+      "ok": true,
+      "expected": {
+        "area": "椰香码头",
+        "time": "16:20 (or 16:21)"
+      },
+      "actual": {
+        "area": "椰香码头",
+        "time": "16:20"
+      }
+    },
+    {
+      "id": "desktop.game.hud.initial",
+      "ok": true,
+      "expected": {
+        "goalText": "归潮灯",
+        "done": "0 / 3",
+        "coin": "36",
+        "actionHidden": false,
+        "actText": "登船游市"
+      },
+      "actual": {
+        "goalText": "归潮灯",
+        "done": "0 / 3",
+        "coin": "36",
+        "actionHidden": false,
+        "actText": "登船游市"
+      }
+    },
+    {
+      "id": "screenshot.game-1440.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.game.canvas.size",
+      "ok": true,
+      "expected": [
+        608,
+        380
+      ],
+      "actual": [
+        608,
+        380
+      ]
+    },
+    {
+      "id": "desktop.game.canvas.length",
+      "ok": true,
+      "expected": 924160,
+      "actual": 924160
+    },
+    {
+      "id": "desktop.game.canvas.nonblank",
+      "ok": true,
+      "expected": "meanLumaAvg > 20 and maxLuma >= 200",
+      "actual": {
+        "meanLumaAvg": 118.747,
+        "maxLuma": 253.556
+      }
+    },
+    {
+      "id": "desktop.npc.hover.found",
+      "ok": true,
+      "expected": "tooltip \"岚叔 · 摆渡人\"",
+      "actual": "岚叔 · 摆渡人"
+    },
+    {
+      "id": "desktop.npc.dialog.content",
+      "ok": true,
+      "expected": {
+        "name": "岚叔",
+        "job": "摆渡人",
+        "textIncludes": "晚归的船",
+        "buttonsIncludes": "再会"
+      },
+      "actual": {
+        "name": "岚叔",
+        "job": "摆渡人",
+        "text": "这条河上的人，天黑了都认自家的灯。做一盏送到东边的萤树下，给晚归的船照照路吧。小船就拴在绿旗边，随你用。",
+        "buttons": [
+          "登船游市",
+          "归潮灯怎么做？",
+          "再会"
+        ]
+      }
+    },
+    {
+      "id": "screenshot.dialog.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.npc.dialog.storage.met",
+      "ok": true,
+      "expected": "met includes 'captain'",
+      "actual": [
+        "captain"
+      ]
+    },
+    {
+      "id": "desktop.dialog.escape",
+      "ok": true,
+      "expected": {
+        "veilHidden": true,
+        "panelChildren": 0
+      },
+      "actual": {
+        "veilHidden": true,
+        "panelChildren": 0,
+        "panelHtmlLength": 0
+      }
+    },
+    {
+      "id": "desktop.night.toggle.time",
+      "ok": true,
+      "expected": {
+        "from": "16:20/16:21",
+        "to": "19:50"
+      },
+      "actual": {
+        "from": "16:21",
+        "to": "19:50"
+      }
+    },
+    {
+      "id": "desktop.night.toggle.toast",
+      "ok": true,
+      "expected": {
+        "visible": true,
+        "textIncludes": "灯火初上"
+      },
+      "actual": {
+        "visible": true,
+        "text": "灯火初上，萤树醒了。"
+      }
+    },
+    {
+      "id": "desktop.night.toggle.storage.day",
+      "ok": true,
+      "expected": {
+        "beforeNot": 1190,
+        "after": 1190
+      },
+      "actual": {
+        "before": 981.2958959999994,
+        "after": 1190
+      }
+    },
+    {
+      "id": "desktop.night.canvas.darker",
+      "ok": true,
+      "expected": "meanLumaAvg < day.meanLumaAvg(118.747) - 8",
+      "actual": 68.072
+    },
+    {
+      "id": "screenshot.game-night.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.book.quest.open",
+      "ok": true,
+      "expected": {
+        "activeTab": "归潮灯",
+        "tabs": "归潮灯|河道图|风味册|怎么玩|南岸游笺",
+        "rows": 4
+      },
+      "actual": {
+        "activeTab": "归潮灯",
+        "tabs": "归潮灯|河道图|风味册|怎么玩|南岸游笺",
+        "rows": 4
+      }
+    },
+    {
+      "id": "desktop.book.quest.content",
+      "ok": true,
+      "expected": {
+        "headingIncludes": "0 / 3",
+        "firstRowIncludes": "北岸的芒婆婆 · 帮忙翻一锅椰饼"
+      },
+      "actual": {
+        "heading": "归潮夜　0 / 3",
+        "firstRow": "椰壳盏 北岸的芒婆婆 · 帮忙翻一锅椰饼 带路 ›"
+      }
+    },
+    {
+      "id": "screenshot.book-quest.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.book.map.open",
+      "ok": true,
+      "expected": {
+        "activeTab": "河道图",
+        "hasMap": true,
+        "rows": 6
+      },
+      "actual": {
+        "activeTab": "河道图",
+        "hasMap": true,
+        "rows": 6
+      }
+    },
+    {
+      "id": "desktop.book.map.content",
+      "ok": true,
+      "expected": "six map rows incl. 花果汊 / 椰香码头 / 萤树湾",
+      "actual": [
+        "花果汊 西埠 · 果园主人 ›",
+        "染帆巷 西桥边 · 认船帆 ›",
+        "椰香码头 北岸 · 岚叔的渡口 ›",
+        "潮鼓台 南岸 · 学敲潮鼓 ›",
+        "鱼露埠 东桥旁 · 渔人的小船 ›",
+        "萤树湾 河东 · 看萤火虫 ›"
+      ]
+    },
+    {
+      "id": "desktop.book.map.canvas",
+      "ok": true,
+      "expected": {
+        "width": 320,
+        "height": 112,
+        "length": 143360,
+        "meanLumaAvg": ">20"
+      },
+      "actual": {
+        "width": 320,
+        "height": 112,
+        "length": 143360,
+        "meanLumaAvg": 121.007
+      }
+    },
+    {
+      "id": "screenshot.book-map.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.book.escape",
+      "ok": true,
+      "expected": {
+        "veilHidden": true,
+        "panelChildren": 0
+      },
+      "actual": {
+        "veilHidden": true,
+        "panelChildren": 0
+      }
+    },
+    {
+      "id": "desktop.book.reopen",
+      "ok": true,
+      "expected": {
+        "activeTab": "归潮灯",
+        "rows": 4
+      },
+      "actual": {
+        "activeTab": "归潮灯",
+        "rows": 4
+      }
+    },
+    {
+      "id": "desktop.cake.route.dialog",
+      "ok": true,
+      "expected": {
+        "name": "芒婆婆",
+        "job": "椰饼摊主",
+        "textIncludes": "头一锅已经起了金边",
+        "buttonsIncludes": "帮忙翻椰饼"
+      },
+      "actual": {
+        "name": "芒婆婆",
+        "job": "椰饼摊主",
+        "text": "河水涨一寸，饼就要多烤一盘。你瞧，头一锅已经起了金边。要不要自己翻一个？椰壳给你留着，洗净了正好做盏灯。",
+        "buttons": [
+          "帮忙翻椰饼",
+          "椰云小饼 · 3 贝",
+          "再会"
+        ]
+      }
+    },
+    {
+      "id": "desktop.cake.route.storage.met",
+      "ok": true,
+      "expected": "met includes ['captain','cake']",
+      "actual": [
+        "captain",
+        "cake"
+      ]
+    },
+    {
+      "id": "screenshot.dialog-niangpopo.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.cake.game.open",
+      "ok": true,
+      "expected": {
+        "h2": "椰饼翻面",
+        "hasPan": true,
+        "flipLabelIncludes": "翻面"
+      },
+      "actual": {
+        "h2": "椰饼翻面",
+        "hasPan": true,
+        "flipLabel": "翻面　[ 空格 ]"
+      }
+    },
+    {
+      "id": "screenshot.cake.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.cake.pan.canvas",
+      "ok": true,
+      "expected": {
+        "width": 188,
+        "height": 78,
+        "length": 58656,
+        "meanLumaAvg": ">20"
+      },
+      "actual": {
+        "width": 188,
+        "height": 78,
+        "length": 58656,
+        "meanLumaAvg": 44.531
+      }
+    },
+    {
+      "id": "desktop.cake.play.success",
+      "ok": true,
+      "expected": "pointer pressed inside green zone (pixel-read timing); storage.cake = true",
+      "actual": {
+        "success": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "pressed": {
+              "w": 188,
+              "h": 78,
+              "greenMin": 71,
+              "greenMax": 125,
+              "greenCenter": 98,
+              "whiteMin": 77,
+              "whiteMax": 79,
+              "pointerX": 78,
+              "atMs": 12285
+            },
+            "outcome": "success"
+          }
+        ]
+      }
+    },
+    {
+      "id": "desktop.cake.reward.dialog",
+      "ok": true,
+      "expected": {
+        "name": "芒婆婆",
+        "textIncludes": [
+          "外脆里软",
+          "3 枚贝币"
+        ],
+        "buttonsIncludes": "看看下一站"
+      },
+      "actual": {
+        "name": "芒婆婆",
+        "text": "外脆里软，正是好火候。饼趁热吃，壳我替你磨平了，一会儿用来盛灯火。\n得到椰壳盏、椰云小饼和 3 枚贝币",
+        "buttons": [
+          "看看下一站",
+          "再会"
+        ]
+      }
+    },
+    {
+      "id": "desktop.cake.reward.hud",
+      "ok": true,
+      "expected": {
+        "done": "1 / 3",
+        "coin": "39",
+        "goalText": "归潮灯",
+        "time": "19:50"
+      },
+      "actual": {
+        "done": "1 / 3",
+        "coin": "39",
+        "goalText": "归潮灯",
+        "time": "19:50"
+      }
+    },
+    {
+      "id": "desktop.cake.reward.storage",
+      "ok": true,
+      "expected": {
+        "cake": true,
+        "money": 39,
+        "mealsIncludes": "cake",
+        "metIncludes": [
+          "captain",
+          "cake"
+        ],
+        "day": 1190
+      },
+      "actual": {
+        "cake": true,
+        "money": 39,
+        "meals": [
+          "cake"
+        ],
+        "met": [
+          "captain",
+          "cake"
+        ],
+        "day": 1190
+      }
+    },
+    {
+      "id": "screenshot.cake-success.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.cake.reward.escape",
+      "ok": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "desktop.reload.startScreenVisible",
+      "ok": true,
+      "expected": {
+        "startHidden": false,
+        "ariaBusy": "false"
+      },
+      "actual": {
+        "startHidden": false,
+        "ariaBusy": "false"
+      }
+    },
+    {
+      "id": "desktop.reload.storage.persisted",
+      "ok": true,
+      "expected": "localStorage raw JSON unchanged after reload",
+      "actual": {
+        "rawEqual": true,
+        "parsed": {
+          "money": 39,
+          "cake": true,
+          "flower": false,
+          "drum": false,
+          "end": false,
+          "fish": false,
+          "cat": false,
+          "dye": false,
+          "met": [
+            "captain",
+            "cake"
+          ],
+          "meals": [
+            "cake"
+          ],
+          "wish": "",
+          "helped": [],
+          "visits": [],
+          "day": 1190,
+          "ride": false
+        }
+      }
+    },
+    {
+      "id": "desktop.reload.hud.restored",
+      "ok": true,
+      "expected": {
+        "area": "椰香码头",
+        "coin": "39",
+        "done": "1 / 3",
+        "goalText": "归潮灯",
+        "time": "19:50 or 19:51"
+      },
+      "actual": {
+        "area": "椰香码头",
+        "coin": "39",
+        "done": "1 / 3",
+        "goalText": "归潮灯",
+        "time": "19:50"
+      }
+    },
+    {
+      "id": "screenshot.game-after-reload.png",
+      "ok": true,
+      "expected": "1440x900",
+      "actual": "1440x900"
+    },
+    {
+      "id": "desktop.reload.canvas.size",
+      "ok": true,
+      "expected": [
+        608,
+        380
+      ],
+      "actual": [
+        608,
+        380
+      ]
+    },
+    {
+      "id": "desktop.reload.canvas.nonblank",
+      "ok": true,
+      "expected": "meanLumaAvg > 20",
+      "actual": 68.859
+    },
+    {
+      "id": "desktop.reload.storage.unchangedAfterRestart",
+      "ok": true,
+      "expected": "localStorage raw JSON unchanged",
+      "actual": {
+        "equal": true
+      }
+    },
+    {
+      "id": "desktop.pageerrors.none",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "id": "desktop.console.unexpected.none",
+      "ok": true,
+      "expected": "0 unexpected console errors",
+      "actual": []
+    },
+    {
+      "id": "desktop.http.nonfavicon.none",
+      "ok": true,
+      "expected": "0 non-favicon HTTP errors",
+      "actual": []
+    },
+    {
+      "id": "desktop.requestfailed.none",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "id": "mobile.start.ready",
+      "ok": true,
+      "expected": {
+        "ariaBusy": "false",
+        "btnDisabled": false,
+        "btnLabelIncludes": "开始游市"
+      },
+      "actual": {
+        "ariaBusy": "false",
+        "btnDisabled": false,
+        "btnLabel": "开始游市"
+      }
+    },
+    {
+      "id": "mobile.start.viewport",
+      "ok": true,
+      "expected": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "devicePixelRatio": 1,
+        "coarsePointer": true
+      },
+      "actual": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "devicePixelRatio": 1,
+        "coarsePointer": true
+      }
+    },
+    {
+      "id": "mobile.start.layout",
+      "ok": true,
+      "expected": "start button fully in 390x844 viewport, no start-screen or horizontal overflow",
+      "actual": {
+        "btnTop": 601.5316162109375,
+        "btnBottom": 663.5316162109375,
+        "startScrollHeight": 844,
+        "startClientHeight": 844,
+        "scroll": [
+          390,
+          844
+        ]
+      }
+    },
+    {
+      "id": "mobile.start.storage.clean",
+      "ok": true,
+      "expected": {
+        "money": 36,
+        "met": [],
+        "cake": false
+      },
+      "actual": {
+        "money": 36,
+        "met": [],
+        "cake": false
+      }
+    },
+    {
+      "id": "screenshot.start-390.png",
+      "ok": true,
+      "expected": "390x844",
+      "actual": "390x844"
+    },
+    {
+      "id": "mobile.game.startTransition",
+      "ok": true,
+      "expected": {
+        "startHidden": true,
+        "startClass": "no leaving",
+        "stageClass": ""
+      },
+      "actual": {
+        "startHidden": true,
+        "startClass": "",
+        "stageClass": ""
+      }
+    },
+    {
+      "id": "mobile.game.hud.initial",
+      "ok": true,
+      "expected": {
+        "area": "椰香码头",
+        "time": "16:20 or 16:21",
+        "goalText": "归潮灯",
+        "done": "0 / 3",
+        "coin": "36",
+        "actionHidden": false,
+        "actText": "登船游市"
+      },
+      "actual": {
+        "area": "椰香码头",
+        "time": "16:20",
+        "goalText": "归潮灯",
+        "done": "0 / 3",
+        "coin": "36",
+        "actionHidden": false,
+        "actText": "登船游市"
+      }
+    },
+    {
+      "id": "screenshot.game-390.png",
+      "ok": true,
+      "expected": "390x844",
+      "actual": "390x844"
+    },
+    {
+      "id": "mobile.game.canvas.size",
+      "ok": true,
+      "expected": [
+        278,
+        602
+      ],
+      "actual": [
+        278,
+        602
+      ]
+    },
+    {
+      "id": "mobile.game.canvas.length",
+      "ok": true,
+      "expected": 669424,
+      "actual": 669424
+    },
+    {
+      "id": "mobile.game.canvas.nonblank",
+      "ok": true,
+      "expected": "meanLumaAvg > 20 and maxLuma >= 200",
+      "actual": {
+        "meanLumaAvg": 120.617,
+        "maxLuma": 252.769
+      }
+    },
+    {
+      "id": "mobile.pageerrors.none",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "id": "mobile.console.unexpected.none",
+      "ok": true,
+      "expected": "0 unexpected console errors",
+      "actual": []
+    },
+    {
+      "id": "mobile.http.nonfavicon.none",
+      "ok": true,
+      "expected": "0 non-favicon HTTP errors",
+      "actual": []
+    },
+    {
+      "id": "mobile.requestfailed.none",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    {
+      "file": "start-1440.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1265723,
+      "sha256": "772437941dc77f435af78598b4c0164cae58ed96be316f68b5afb97d22075961",
+      "takenAtMs": 3198,
+      "takenAtElapsedSec": 3.2
+    },
+    {
+      "file": "game-1440.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 401756,
+      "sha256": "f7bce07484d8f535fead1f2e3b1628047d1e34200bd03045798cbe140d7d1b1b",
+      "takenAtMs": 4432,
+      "takenAtElapsedSec": 4.43
+    },
+    {
+      "file": "dialog.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 538446,
+      "sha256": "b04fc27fe18a9124d14cebb99be98171a63f12e5ab722a0715f96b5940c3b54e",
+      "takenAtMs": 5441,
+      "takenAtElapsedSec": 5.44
+    },
+    {
+      "file": "game-night.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 494422,
+      "sha256": "a16af550f4d58c6cd40c0e8416e2985ec672c605ae57f87447a3ba6ae784fb85",
+      "takenAtMs": 9222,
+      "takenAtElapsedSec": 9.22
+    },
+    {
+      "file": "book-quest.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 527483,
+      "sha256": "2e276cc52b8eb2b6dadc2d08073b14f85a0fac3e5b6c6cb4b292e995ab440a6c",
+      "takenAtMs": 9652,
+      "takenAtElapsedSec": 9.65
+    },
+    {
+      "file": "book-map.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 471003,
+      "sha256": "e48a6904552052988ea10c9b0de85d173d55e76305c33d85cd6b85f9244202c4",
+      "takenAtMs": 10246,
+      "takenAtElapsedSec": 10.25
+    },
+    {
+      "file": "dialog-niangpopo.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 630112,
+      "sha256": "56111941d811fe4a7a6abcaa9a49c5937a72f7335193b998eb64f6b49fdd038b",
+      "takenAtMs": 11710,
+      "takenAtElapsedSec": 11.71
+    },
+    {
+      "file": "cake.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 460990,
+      "sha256": "3fca56d239fe6b0c84ecea92e67bc5cdf6eb75c0dff31a7167201cbffaabcdcd",
+      "takenAtMs": 12045,
+      "takenAtElapsedSec": 12.04
+    },
+    {
+      "file": "cake-success.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 627966,
+      "sha256": "7c20deeac1e8a624ab8b05caddeed1b65bee9650899769ce5f2c6fc06839ef56",
+      "takenAtMs": 12800,
+      "takenAtElapsedSec": 12.8
+    },
+    {
+      "file": "game-after-reload.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 500811,
+      "sha256": "2b9b7a77da1c745cd9fbe36acd832972f0aba5a40e0b25d46aafa60cc032b2e1",
+      "takenAtMs": 15212,
+      "takenAtElapsedSec": 15.21
+    },
+    {
+      "file": "start-390.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 281852,
+      "sha256": "612c429912df273d9e107f70704c296ffc823ff641180608f0e54f44c865330e",
+      "takenAtMs": 17784,
+      "takenAtElapsedSec": 17.78
+    },
+    {
+      "file": "game-390.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 200160,
+      "sha256": "093d7c8b0ddff8bd3a75b35f33715e3751abb103f481f639ed354aa34994d3d6",
+      "takenAtMs": 18994,
+      "takenAtElapsedSec": 18.99
+    }
+  ],
+  "canvas": {
+    "desktop.game-day": {
+      "name": "desktop.game-day",
+      "selector": "#game",
+      "sampledAtMs": 4781,
+      "count": 3,
+      "gapMs": 150,
+      "frames": [
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "7dd760fc",
+          "meanR": 130.884,
+          "meanG": 117.732,
+          "meanB": 92.066,
+          "meanLuma": 118.675,
+          "minLuma": 18.241,
+          "maxLuma": 253.556,
+          "readAtMs": 3916
+        },
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "99f06474",
+          "meanR": 131.072,
+          "meanG": 117.89,
+          "meanB": 92.141,
+          "meanLuma": 118.834,
+          "minLuma": 18.241,
+          "maxLuma": 253.556,
+          "readAtMs": 4086
+        },
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "fe8177cc",
+          "meanR": 130.926,
+          "meanG": 117.793,
+          "meanB": 92.113,
+          "meanLuma": 118.731,
+          "minLuma": 18.241,
+          "maxLuma": 253.412,
+          "readAtMs": 4259
+        }
+      ],
+      "width": 608,
+      "height": 380,
+      "length": 924160,
+      "meanLumaAvg": 118.747,
+      "meanLumaMin": 118.675,
+      "meanLumaMax": 118.834,
+      "lumaRange": 0.159,
+      "hashes": [
+        "7dd760fc",
+        "99f06474",
+        "fe8177cc"
+      ],
+      "uniqueHashes": 3
+    },
+    "desktop.game-night": {
+      "name": "desktop.game-night",
+      "selector": "#game",
+      "sampledAtMs": 9114,
+      "count": 3,
+      "gapMs": 150,
+      "frames": [
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "9b539d3a",
+          "meanR": 77.161,
+          "meanG": 65.294,
+          "meanB": 70.763,
+          "meanLuma": 68.211,
+          "minLuma": 19.153,
+          "maxLuma": 252.329,
+          "readAtMs": 8250
+        },
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "474bc08a",
+          "meanR": 76.972,
+          "meanG": 65.079,
+          "meanB": 70.719,
+          "meanLuma": 68.015,
+          "minLuma": 19.153,
+          "maxLuma": 252.473,
+          "readAtMs": 8418
+        },
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "67e4670d",
+          "meanR": 76.931,
+          "meanG": 65.059,
+          "meanB": 70.706,
+          "meanLuma": 67.991,
+          "minLuma": 19.153,
+          "maxLuma": 252.401,
+          "readAtMs": 8593
+        }
+      ],
+      "width": 608,
+      "height": 380,
+      "length": 924160,
+      "meanLumaAvg": 68.072,
+      "meanLumaMin": 67.991,
+      "meanLumaMax": 68.211,
+      "lumaRange": 0.22,
+      "hashes": [
+        "9b539d3a",
+        "474bc08a",
+        "67e4670d"
+      ],
+      "uniqueHashes": 3
+    },
+    "desktop.book-map": {
+      "name": "desktop.book-map",
+      "selector": "#map",
+      "sampledAtMs": 10138,
+      "count": 2,
+      "gapMs": 120,
+      "frames": [
+        {
+          "present": true,
+          "width": 320,
+          "height": 112,
+          "length": 143360,
+          "fnv1a32": "43921d5f",
+          "meanR": 99.588,
+          "meanG": 129.467,
+          "meanB": 100.275,
+          "meanLuma": 121.007,
+          "minLuma": 35.481,
+          "maxLuma": 246.036,
+          "readAtMs": 9482
+        },
+        {
+          "present": true,
+          "width": 320,
+          "height": 112,
+          "length": 143360,
+          "fnv1a32": "43921d5f",
+          "meanR": 99.588,
+          "meanG": 129.467,
+          "meanB": 100.275,
+          "meanLuma": 121.007,
+          "minLuma": 35.481,
+          "maxLuma": 246.036,
+          "readAtMs": 9617
+        }
+      ],
+      "width": 320,
+      "height": 112,
+      "length": 143360,
+      "meanLumaAvg": 121.007,
+      "meanLumaMin": 121.007,
+      "meanLumaMax": 121.007,
+      "lumaRange": 0,
+      "hashes": [
+        "43921d5f",
+        "43921d5f"
+      ],
+      "uniqueHashes": 1
+    },
+    "desktop.cake-pan": {
+      "name": "desktop.cake-pan",
+      "selector": "#pan",
+      "sampledAtMs": 12167,
+      "count": 2,
+      "gapMs": 100,
+      "frames": [
+        {
+          "present": true,
+          "width": 188,
+          "height": 78,
+          "length": 58656,
+          "fnv1a32": "d5afcb8d",
+          "meanR": 57.858,
+          "meanG": 41.87,
+          "meanB": 31.815,
+          "meanLuma": 44.543,
+          "minLuma": 0,
+          "maxLuma": 246.036,
+          "readAtMs": 11528
+        },
+        {
+          "present": true,
+          "width": 188,
+          "height": 78,
+          "length": 58656,
+          "fnv1a32": "8e47ab41",
+          "meanR": 57.819,
+          "meanG": 41.848,
+          "meanB": 31.812,
+          "meanLuma": 44.519,
+          "minLuma": 0,
+          "maxLuma": 246.036,
+          "readAtMs": 11646
+        }
+      ],
+      "width": 188,
+      "height": 78,
+      "length": 58656,
+      "meanLumaAvg": 44.531,
+      "meanLumaMin": 44.519,
+      "meanLumaMax": 44.543,
+      "lumaRange": 0.024,
+      "hashes": [
+        "d5afcb8d",
+        "8e47ab41"
+      ],
+      "uniqueHashes": 2
+    },
+    "desktop.game-after-reload": {
+      "name": "desktop.game-after-reload",
+      "selector": "#game",
+      "sampledAtMs": 15536,
+      "count": 3,
+      "gapMs": 150,
+      "frames": [
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "c554774c",
+          "meanR": 78.241,
+          "meanG": 65.898,
+          "meanB": 71.217,
+          "meanLuma": 68.906,
+          "minLuma": 19.153,
+          "maxLuma": 252.473,
+          "readAtMs": 2412
+        },
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "3a4d5319",
+          "meanR": 78.201,
+          "meanG": 65.8,
+          "meanB": 71.154,
+          "meanLuma": 68.823,
+          "minLuma": 19.153,
+          "maxLuma": 252.256,
+          "readAtMs": 2574
+        },
+        {
+          "present": true,
+          "width": 608,
+          "height": 380,
+          "length": 924160,
+          "fnv1a32": "b40adc8e",
+          "meanR": 78.181,
+          "meanG": 65.836,
+          "meanB": 71.195,
+          "meanLuma": 68.848,
+          "minLuma": 19.153,
+          "maxLuma": 251.252,
+          "readAtMs": 2727
+        }
+      ],
+      "width": 608,
+      "height": 380,
+      "length": 924160,
+      "meanLumaAvg": 68.859,
+      "meanLumaMin": 68.823,
+      "meanLumaMax": 68.906,
+      "lumaRange": 0.083,
+      "hashes": [
+        "c554774c",
+        "3a4d5319",
+        "b40adc8e"
+      ],
+      "uniqueHashes": 3
+    },
+    "mobile.game-day": {
+      "name": "mobile.game-day",
+      "selector": "#game",
+      "sampledAtMs": 19171,
+      "count": 2,
+      "gapMs": 150,
+      "frames": [
+        {
+          "present": true,
+          "width": 278,
+          "height": 602,
+          "length": 669424,
+          "fnv1a32": "4bf4cf2a",
+          "meanR": 141.724,
+          "meanG": 117.449,
+          "meanB": 89.671,
+          "meanLuma": 120.605,
+          "minLuma": 26.132,
+          "maxLuma": 252.769,
+          "readAtMs": 3400
+        },
+        {
+          "present": true,
+          "width": 278,
+          "height": 602,
+          "length": 669424,
+          "fnv1a32": "b71c252c",
+          "meanR": 141.735,
+          "meanG": 117.476,
+          "meanB": 89.713,
+          "meanLuma": 120.629,
+          "minLuma": 26.132,
+          "maxLuma": 252.408,
+          "readAtMs": 3568
+        }
+      ],
+      "width": 278,
+      "height": 602,
+      "length": 669424,
+      "meanLumaAvg": 120.617,
+      "meanLumaMin": 120.605,
+      "meanLumaMax": 120.629,
+      "lumaRange": 0.024,
+      "hashes": [
+        "4bf4cf2a",
+        "b71c252c"
+      ],
+      "uniqueHashes": 2
+    }
+  },
+  "evidence": {
+    "desktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "deviceScaleFactor": 1,
+        "isMobile": false,
+        "hasTouch": false
+      },
+      "ready": {
+        "ariaBusy": "false",
+        "startHidden": false,
+        "startClass": "",
+        "btnDisabled": false,
+        "btnLabel": "开始游市",
+        "startRect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "btnRect": {
+          "x": 146.390625,
+          "y": 564.4482421875,
+          "width": 288,
+          "height": 62,
+          "top": 564.4482421875,
+          "bottom": 626.4482421875
+        }
+      },
+      "readyAfterMs": 1382,
+      "start": {
+        "title": "萤湾水市 · 归潮夜",
+        "lang": "zh-CN",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "devicePixelRatio": 1,
+        "scrollWidth": 1440,
+        "scrollHeight": 900,
+        "startRect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "startTitle": "萤湾水市 · 归潮夜",
+        "startLede": "潮水把灯火送回湾里，归潮夜便到了。 逛一逛临水小集，收齐三样风物，去萤树下放一盏灯。",
+        "startBtnText": "开始游市 ›",
+        "tips": [
+          "WASD 漫步水市",
+          "E 交谈互动",
+          "M 翻看手记",
+          "T 切换昼夜"
+        ],
+        "guideText": ""
+      },
+      "startStorage": {
+        "raw": "{\"money\":36,\"cake\":false,\"flower\":false,\"drum\":false,\"end\":false,\"fish\":false,\"cat\":false,\"dye\":false,\"met\":[],\"meals\":[],\"wish\":\"\",\"helped\":[],\"visits\":[],\"day\":980,\"ride\":false}",
+        "parsed": {
+          "money": 36,
+          "cake": false,
+          "flower": false,
+          "drum": false,
+          "end": false,
+          "fish": false,
+          "cat": false,
+          "dye": false,
+          "met": [],
+          "meals": [],
+          "wish": "",
+          "helped": [],
+          "visits": [],
+          "day": 980,
+          "ride": false
+        },
+        "parseError": null
+      },
+      "startTransition": {
+        "startHidden": true,
+        "startClass": "",
+        "stageClass": ""
+      },
+      "hudDay": {
+        "area": "椰香码头",
+        "time": "16:20",
+        "goalText": "归潮灯",
+        "done": "0 / 3",
+        "coin": "36",
+        "actText": "登船游市",
+        "actionHidden": false,
+        "startHidden": true,
+        "stageClass": "",
+        "bodyClass": "",
+        "toastText": "",
+        "toastVisible": false
+      },
+      "captainHoverGuesses": [
+        [
+          630,
+          362
+        ],
+        [
+          630,
+          386
+        ],
+        [
+          630,
+          339
+        ],
+        [
+          560,
+          300
+        ]
+      ],
+      "hoverCaptain": {
+        "method": "predicted",
+        "found": {
+          "x": 630,
+          "y": 362,
+          "hidden": false,
+          "text": "岚叔 · 摆渡人"
+        },
+        "triedPoints": 1,
+        "attemptsTail": [
+          {
+            "x": 630,
+            "y": 362,
+            "hidden": false,
+            "text": "岚叔 · 摆渡人"
+          }
+        ]
+      },
+      "captainDialog": {
+        "veilHidden": false,
+        "veilClass": "speak",
+        "panelClass": "paper",
+        "h2": "岚叔",
+        "name": "岚叔",
+        "job": "摆渡人",
+        "text": "这条河上的人，天黑了都认自家的灯。做一盏送到东边的萤树下，给晚归的船照照路吧。小船就拴在绿旗边，随你用。",
+        "buttons": [
+          "登船游市",
+          "归潮灯怎么做？",
+          "再会"
+        ],
+        "allButtons": [
+          "×",
+          "登船游市",
+          "归潮灯怎么做？",
+          "再会"
+        ],
+        "hasPan": false,
+        "panSize": null,
+        "flipLabel": null,
+        "hasMap": false,
+        "mapSize": null,
+        "panelChildCount": 3
+      },
+      "captainStorage": {
+        "raw": "{\"money\":36,\"cake\":false,\"flower\":false,\"drum\":false,\"end\":false,\"fish\":false,\"cat\":false,\"dye\":false,\"met\":[\"captain\"],\"meals\":[],\"wish\":\"\",\"helped\":[],\"visits\":[],\"day\":981.2958959999994,\"ride\":false}",
+        "parsed": {
+          "money": 36,
+          "cake": false,
+          "flower": false,
+          "drum": false,
+          "end": false,
+          "fish": false,
+          "cat": false,
+          "dye": false,
+          "met": [
+            "captain"
+          ],
+          "meals": [],
+          "wish": "",
+          "helped": [],
+          "visits": [],
+          "day": 981.2958959999994,
+          "ride": false
+        },
+        "parseError": null
+      },
+      "afterCaptainEscape": {
+        "veilHidden": true,
+        "panelChildren": 0,
+        "panelHtmlLength": 0
+      },
+      "nightToggle": {
+        "timeBefore": "16:21",
+        "timeAfter": "19:50",
+        "immediatelyAfterPress": {
+          "time": "19:50",
+          "toastText": "灯火初上，萤树醒了。",
+          "toastVisible": true
+        }
+      },
+      "bookQuest": {
+        "veilHidden": false,
+        "veilClass": "",
+        "panelClass": "paper book",
+        "h2": "水市手记",
+        "tabs": [
+          "归潮灯",
+          "河道图",
+          "风味册",
+          "怎么玩",
+          "南岸游笺"
+        ],
+        "activeTab": "归潮灯",
+        "rows": [
+          "椰壳盏 北岸的芒婆婆 · 帮忙翻一锅椰饼 带路 ›",
+          "花环 河上的茉莉 · 乘船去编一圈鲜花 带路 ›",
+          "鼓火 南岸的阿棠 · 跟着鼓点接住火种 带路 ›",
+          "去萤树下放灯 萤树湾的月栖婆婆 · 一起放灯 去赏萤 ›"
+        ],
+        "heading": "归潮夜　0 / 3",
+        "hasMap": false,
+        "mapSize": null
+      },
+      "bookMap": {
+        "veilHidden": false,
+        "veilClass": "",
+        "panelClass": "paper book",
+        "h2": "水市手记",
+        "tabs": [
+          "归潮灯",
+          "河道图",
+          "风味册",
+          "怎么玩",
+          "南岸游笺"
+        ],
+        "activeTab": "河道图",
+        "rows": [
+          "花果汊 西埠 · 果园主人 ›",
+          "染帆巷 西桥边 · 认船帆 ›",
+          "椰香码头 北岸 · 岚叔的渡口 ›",
+          "潮鼓台 南岸 · 学敲潮鼓 ›",
+          "鱼露埠 东桥旁 · 渔人的小船 ›",
+          "萤树湾 河东 · 看萤火虫 ›"
+        ],
+        "heading": null,
+        "hasMap": true,
+        "mapSize": [
+          320,
+          112
+        ]
+      },
+      "afterBookEscape": {
+        "veilHidden": true,
+        "panelChildren": 0
+      },
+      "cakeDialog": {
+        "veilHidden": false,
+        "veilClass": "speak",
+        "panelClass": "paper",
+        "h2": "芒婆婆",
+        "name": "芒婆婆",
+        "job": "椰饼摊主",
+        "text": "河水涨一寸，饼就要多烤一盘。你瞧，头一锅已经起了金边。要不要自己翻一个？椰壳给你留着，洗净了正好做盏灯。",
+        "buttons": [
+          "帮忙翻椰饼",
+          "椰云小饼 · 3 贝",
+          "再会"
+        ],
+        "allButtons": [
+          "×",
+          "帮忙翻椰饼",
+          "椰云小饼 · 3 贝",
+          "再会"
+        ],
+        "hasPan": false,
+        "panSize": null,
+        "flipLabel": null,
+        "hasMap": false,
+        "mapSize": null,
+        "panelChildCount": 3
+      },
+      "cakeOpen": {
+        "veilHidden": false,
+        "veilClass": "",
+        "panelClass": "paper",
+        "h2": "椰饼翻面",
+        "name": null,
+        "job": null,
+        "text": null,
+        "buttons": [],
+        "allButtons": [
+          "×",
+          "翻面 [ 空格 ]"
+        ],
+        "hasPan": true,
+        "panSize": [
+          188,
+          78
+        ],
+        "flipLabel": "翻面　[ 空格 ]",
+        "hasMap": false,
+        "mapSize": null,
+        "panelChildCount": 2
+      },
+      "cakePlay": {
+        "success": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "pressed": {
+              "w": 188,
+              "h": 78,
+              "greenMin": 71,
+              "greenMax": 125,
+              "greenCenter": 98,
+              "whiteMin": 77,
+              "whiteMax": 79,
+              "pointerX": 78,
+              "atMs": 12285
+            },
+            "outcome": "success"
+          }
+        ]
+      },
+      "cakeReward": {
+        "dialog": {
+          "veilHidden": false,
+          "veilClass": "speak",
+          "panelClass": "paper",
+          "h2": "芒婆婆",
+          "name": "芒婆婆",
+          "job": "椰饼摊主",
+          "text": "外脆里软，正是好火候。饼趁热吃，壳我替你磨平了，一会儿用来盛灯火。\n得到椰壳盏、椰云小饼和 3 枚贝币",
+          "buttons": [
+            "看看下一站",
+            "再会"
+          ],
+          "allButtons": [
+            "×",
+            "看看下一站",
+            "再会"
+          ],
+          "hasPan": false,
+          "panSize": null,
+          "flipLabel": null,
+          "hasMap": false,
+          "mapSize": null,
+          "panelChildCount": 3
+        },
+        "hud": {
+          "area": "椰香码头",
+          "time": "19:50",
+          "goalText": "归潮灯",
+          "done": "1 / 3",
+          "coin": "39",
+          "actText": "交谈 · 芒婆婆",
+          "actionHidden": false,
+          "startHidden": true,
+          "stageClass": "",
+          "bodyClass": "",
+          "toastText": "灯火初上，萤树醒了。",
+          "toastVisible": false
+        },
+        "storage": {
+          "raw": "{\"money\":39,\"cake\":true,\"flower\":false,\"drum\":false,\"end\":false,\"fish\":false,\"cat\":false,\"dye\":false,\"met\":[\"captain\",\"cake\"],\"meals\":[\"cake\"],\"wish\":\"\",\"helped\":[],\"visits\":[],\"day\":1190,\"ride\":false}",
+          "parsed": {
+            "money": 39,
+            "cake": true,
+            "flower": false,
+            "drum": false,
+            "end": false,
+            "fish": false,
+            "cat": false,
+            "dye": false,
+            "met": [
+              "captain",
+              "cake"
+            ],
+            "meals": [
+              "cake"
+            ],
+            "wish": "",
+            "helped": [],
+            "visits": [],
+            "day": 1190,
+            "ride": false
+          },
+          "parseError": null
+        }
+      },
+      "reload": {
+        "beforeRaw": "{\"money\":39,\"cake\":true,\"flower\":false,\"drum\":false,\"end\":false,\"fish\":false,\"cat\":false,\"dye\":false,\"met\":[\"captain\",\"cake\"],\"meals\":[\"cake\"],\"wish\":\"\",\"helped\":[],\"visits\":[],\"day\":1190,\"ride\":false}",
+        "afterLoadRaw": "{\"money\":39,\"cake\":true,\"flower\":false,\"drum\":false,\"end\":false,\"fish\":false,\"cat\":false,\"dye\":false,\"met\":[\"captain\",\"cake\"],\"meals\":[\"cake\"],\"wish\":\"\",\"helped\":[],\"visits\":[],\"day\":1190,\"ride\":false}",
+        "readyAfterReload": {
+          "ariaBusy": "false",
+          "startHidden": false,
+          "startClass": "",
+          "btnDisabled": false,
+          "btnLabel": "开始游市",
+          "startRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900
+          },
+          "btnRect": {
+            "x": 146.390625,
+            "y": 570.9259033203125,
+            "width": 288,
+            "height": 62,
+            "top": 570.9259033203125,
+            "bottom": 632.9259033203125
+          }
+        },
+        "storageEqualAfterReload": true,
+        "hud": {
+          "area": "椰香码头",
+          "time": "19:50",
+          "goalText": "归潮灯",
+          "done": "1 / 3",
+          "coin": "39",
+          "actText": "登船游市",
+          "actionHidden": false,
+          "startHidden": true,
+          "stageClass": "",
+          "bodyClass": "",
+          "toastText": "",
+          "toastVisible": false
+        }
+      },
+      "desktopStorageFinal": {
+        "raw": "{\"money\":39,\"cake\":true,\"flower\":false,\"drum\":false,\"end\":false,\"fish\":false,\"cat\":false,\"dye\":false,\"met\":[\"captain\",\"cake\"],\"meals\":[\"cake\"],\"wish\":\"\",\"helped\":[],\"visits\":[],\"day\":1190,\"ride\":false}",
+        "parsed": {
+          "money": 39,
+          "cake": true,
+          "flower": false,
+          "drum": false,
+          "end": false,
+          "fish": false,
+          "cat": false,
+          "dye": false,
+          "met": [
+            "captain",
+            "cake"
+          ],
+          "meals": [
+            "cake"
+          ],
+          "wish": "",
+          "helped": [],
+          "visits": [],
+          "day": 1190,
+          "ride": false
+        },
+        "parseError": null
+      },
+      "durationUntilDesktopEndMs": 15538
+    },
+    "mobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "deviceScaleFactor": 1,
+        "isMobile": true,
+        "hasTouch": true
+      },
+      "ready": {
+        "ariaBusy": "false",
+        "startHidden": false,
+        "startClass": "",
+        "btnDisabled": false,
+        "btnLabel": "开始游市",
+        "startRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        "btnRect": {
+          "x": 69,
+          "y": 601.5316162109375,
+          "width": 252,
+          "height": 62,
+          "top": 601.5316162109375,
+          "bottom": 663.5316162109375
+        }
+      },
+      "readyAfterMs": 16198,
+      "layout": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "devicePixelRatio": 1,
+        "screen": [
+          390,
+          844
+        ],
+        "coarsePointer": true,
+        "canvas": {
+          "w": 278,
+          "h": 602,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        },
+        "start": {
+          "scrollHeight": 844,
+          "clientHeight": 844,
+          "scrollTop": 0
+        },
+        "btn": {
+          "x": 69,
+          "y": 601.5316162109375,
+          "width": 252,
+          "height": 62,
+          "top": 601.5316162109375,
+          "bottom": 663.5316162109375,
+          "left": 69,
+          "right": 321
+        },
+        "display": {
+          "full": "none",
+          "guide": "none",
+          "startTips": "none"
+        },
+        "scroll": [
+          390,
+          844
+        ],
+        "startTitle": "萤湾水市 · 归潮夜"
+      },
+      "startStorage": {
+        "raw": "{\"money\":36,\"cake\":false,\"flower\":false,\"drum\":false,\"end\":false,\"fish\":false,\"cat\":false,\"dye\":false,\"met\":[],\"meals\":[],\"wish\":\"\",\"helped\":[],\"visits\":[],\"day\":980,\"ride\":false}",
+        "parsed": {
+          "money": 36,
+          "cake": false,
+          "flower": false,
+          "drum": false,
+          "end": false,
+          "fish": false,
+          "cat": false,
+          "dye": false,
+          "met": [],
+          "meals": [],
+          "wish": "",
+          "helped": [],
+          "visits": [],
+          "day": 980,
+          "ride": false
+        },
+        "parseError": null
+      },
+      "startTransition": {
+        "startHidden": true,
+        "startClass": "",
+        "stageClass": ""
+      },
+      "hud": {
+        "area": "椰香码头",
+        "time": "16:20",
+        "goalText": "归潮灯",
+        "done": "0 / 3",
+        "coin": "36",
+        "actText": "登船游市",
+        "actionHidden": false,
+        "startHidden": true,
+        "stageClass": "",
+        "bodyClass": "",
+        "toastText": "",
+        "toastVisible": false
+      }
+    }
+  },
+  "diagnostics": {
+    "desktop": {
+      "consoleErrors": 0,
+      "benignFavicon404ConsoleErrors": [],
+      "unexpectedConsoleErrors": [],
+      "pageErrors": [],
+      "httpErrors": [],
+      "nonFaviconHttpErrors": [],
+      "requestFailures": [],
+      "consoleWarnings": [
+        {
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+          "url": null
+        },
+        {
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+          "url": null
+        },
+        {
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+          "url": null
+        },
+        {
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+          "url": null
+        }
+      ]
+    },
+    "mobile": {
+      "consoleErrors": 0,
+      "benignFavicon404ConsoleErrors": [],
+      "unexpectedConsoleErrors": [],
+      "pageErrors": [],
+      "httpErrors": [],
+      "nonFaviconHttpErrors": [],
+      "requestFailures": [],
+      "consoleWarnings": [
+        {
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+          "url": null
+        }
+      ]
+    }
+  },
+  "notes": [
+    "FNV-1a 32-bit hashes are computed over all raw RGBA bytes of canvas.getImageData(); they are per-frame snapshots, not cross-run stable identifiers.",
+    "Screenshots include live animation (fireflies, water, walking NPCs, floating talisman); byte hashes are informational only. See REPORT.md for measured run-to-run tolerances.",
+    "getImageData is read 2-3 times per sampling point; Chrome may emit a benign Canvas2D willReadFrequently console warning caused by this harness, not by the app."
+  ],
+  "timings": [],
+  "finishedAt": "2026-12-22T06:37:35.829Z",
+  "durationMs": 19314
+}

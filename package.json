@@ -1,0 +1,18 @@
+{
+  "name": "yingwan-water-market",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "萤湾水市 · 归潮夜 — Vite 模块化像素水市",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:cycles": "node tests/check-cycles.mjs",
+    "test:e2e": "node tests/run-e2e.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.5"
+  }
+}

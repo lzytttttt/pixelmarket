@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#173235"><meta name="version" content="0.1.0"><meta name="author" content="无极Ayaya"><title>萤湾水市 · 归潮夜</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%231b393c%27/%3E%3Cpath d=%27M32 9c8 11 12 17 12 25a12 12 0 0 1-24 0c0-8 4-14 12-25Z%27 fill=%27%23ffca70%27/%3E%3Cpath d=%27M32 24c4 6 6 9 6 13a6 6 0 0 1-12 0c0-4 2-9 6-13Z%27 fill=%27%23fff3bd%27/%3E%3C/svg%3E">
+</head>
+<body><main id="stage" class="starting">
+<canvas id="game" aria-label="萤湾水市。点击地面移动，点击人物交谈，绿旗处登船。按 M 打开水市手记。"></canvas>
+<div id="tl" class="hud">
+<button id="location" class="frame" title="切换白天和夜市（T）"><canvas class="icon" id="clock" width="32" height="32"></canvas><span><b>萤湾水市</b><small><span id="area">椰香码头</span><i></i><span id="time">16:20</span></small></span></button>
+<button id="goal" title="查看归潮夜的故事与指引"><canvas class="icon" data-art="lamp"></canvas><span id="goalText">归潮灯</span><span id="done">0 / 3</span></button>
+</div>
+<div id="tr" class="hud">
+<button id="money" class="frame" title="贝币与风物收藏"><canvas class="icon" data-art="shell"></canvas><span id="coin">36</span></button>
+<button id="book" class="frame" title="水市手记与地图（M）" aria-label="手记与地图"><canvas class="icon" data-art="book"></canvas></button>
+<button id="sound" class="frame" title="开启音乐和水声（V）" aria-label="声音"><canvas class="icon" id="speaker"></canvas></button>
+<button id="full" class="frame" title="全屏（F）" aria-label="全屏"><canvas class="icon" data-art="full"></canvas></button>
+</div>
+<div id="bl" class="hud"><button id="guide"><kbd>WASD</kbd> 移动 <i></i><kbd>E</kbd> 交互 <i></i><kbd>M</kbd> 手记</button></div>
+<div id="bc" class="hud"><button id="action" class="frame"><kbd id="actKey">E</kbd><canvas id="actIcon" class="icon"></canvas><strong id="actText">登船游市</strong></button></div>
+<div id="br" class="hud"><button id="south" class="frame" title="南岸游笺（N）"><canvas data-art="flower" class="icon"></canvas>南岸游笺</button><button id="sail" class="frame" hidden><canvas data-art="boat" class="icon"></canvas><span id="cruiseText">听风巡游</span></button></div>
+<div id="wish" hidden></div><div id="tip" hidden></div><div id="toast" role="status"></div><div id="joy"><span></span></div>
+<div id="veil" hidden><section role="dialog" aria-modal="true" aria-label="水市" id="panel" class="paper"></section></div>
+<section id="startScreen" role="dialog" aria-modal="true" aria-labelledby="startTitle" aria-describedby="startLede" aria-busy="true">
+<div class="start-fireflies" aria-hidden="true">
+<i style="--x:64%;--y:23%;--s:4px;--dx:14px;--dy:20px;--t:9s;--d:-2s"></i><i style="--x:84%;--y:30%;--s:3px;--dx:-12px;--dy:16px;--t:11s;--d:-6s"></i><i style="--x:76%;--y:66%;--s:5px;--dx:10px;--dy:-18px;--t:10s;--d:-4s"></i><i style="--x:90%;--y:78%;--s:3px;--dx:-14px;--dy:-14px;--t:8s;--d:-1s"></i><i style="--x:58%;--y:74%;--s:3px;--dx:16px;--dy:-12px;--t:12s;--d:-8s"></i><i style="--x:92%;--y:18%;--s:4px;--dx:-10px;--dy:18px;--t:10s;--d:-3s"></i><i style="--x:70%;--y:44%;--s:3px;--dx:12px;--dy:-20px;--t:13s;--d:-7s"></i><i style="--x:48%;--y:28%;--s:3px;--dx:16px;--dy:14px;--t:9.5s;--d:-5s"></i><i style="--x:80%;--y:86%;--s:4px;--dx:-8px;--dy:-18px;--t:11s;--d:-2.5s"></i><i style="--x:36%;--y:70%;--s:3px;--dx:12px;--dy:-16px;--t:12.5s;--d:-9s"></i><i style="--x:28%;--y:22%;--s:3px;--dx:14px;--dy:18px;--t:10.5s;--d:-6.5s"></i><i style="--x:64%;--y:88%;--s:3px;--dx:-12px;--dy:-14px;--t:9s;--d:-4.5s"></i>
+</div>
+<div class="start-shell">
+<div class="start-copy">
+<p class="start-kicker"><i></i>灯火 · 船歌 · 归潮时</p>
+<h1 class="start-title" id="startTitle" aria-label="萤湾水市 · 归潮夜">
+<span class="start-title-main" aria-hidden="true"><span>萤</span><span>湾</span><span>水</span><span>市</span></span>
+<span class="start-title-sub" aria-hidden="true"><span class="sub-rule"></span><span class="sub-text">归潮夜</span><span class="sub-rule"></span></span>
+</h1>
+<p class="start-lede" id="startLede">潮水把灯火送回湾里，<b>归潮夜</b>便到了。<br><span class="nowrap">逛一逛临水小集，</span><span class="nowrap">收齐三样风物，</span><span class="nowrap">去萤树下放一盏灯。</span></p>
+<div class="start-action">
+<button id="startBtn" class="start-btn" type="button" disabled>
+<svg class="start-btn-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+<rect x="11" y="1" width="2" height="3" fill="#4b1c25"/><rect x="7" y="4" width="10" height="2" fill="#4b1c25"/><rect x="8" y="5" width="8" height="1" fill="#ffe4a0"/><rect x="5" y="7" width="14" height="11" fill="#4b1c25"/><rect x="6" y="8" width="12" height="9" fill="#b43435"/><rect x="8" y="8" width="2" height="9" fill="#e1533f"/><rect x="12" y="8" width="1" height="9" fill="#ffbf55"/><rect x="14" y="8" width="3" height="9" fill="#c64338"/><rect x="10" y="10" width="4" height="1" fill="#ffe38a"/><rect x="9" y="11" width="6" height="1" fill="#ffe38a"/><rect x="10" y="12" width="4" height="1" fill="#ffd166"/><rect x="11" y="10" width="2" height="3" fill="#fff4c8"/><rect x="7" y="18" width="10" height="2" fill="#4b1c25"/><rect x="9" y="20" width="6" height="1" fill="#ffd67d"/><rect x="11" y="21" width="2" height="2" fill="#bf3a36"/>
+</svg>
+<span id="startBtnLabel" class="start-btn-label">正在点亮灯火…</span>
+<span class="start-btn-arrow" aria-hidden="true">›</span>
+</button>
+<p class="start-note">键盘与触屏皆可游玩<br>足迹会自动保存在本机</p>
+</div>
+<ul class="start-tips" aria-label="操作提示">
+<li><kbd>WASD</kbd><span>漫步水市</span></li>
+<li><kbd>E</kbd><span>交谈互动</span></li>
+<li><kbd>M</kbd><span>翻看手记</span></li>
+<li><kbd>T</kbd><span>切换昼夜</span></li>
+</ul>
+</div>
+<div class="start-visual" aria-hidden="true">
+<div class="start-talisman">
+<svg class="talisman-art" viewBox="0 0 240 240" aria-hidden="true" focusable="false" shape-rendering="crispEdges">
+<defs>
+<radialGradient id="lsHalo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd46e" stop-opacity=".52"/><stop offset=".42" stop-color="#ff9d4d" stop-opacity=".19"/><stop offset="1" stop-color="#ff9d4d" stop-opacity="0"/></radialGradient>
+<radialGradient id="lsCore" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fffbd7" stop-opacity=".98"/><stop offset=".38" stop-color="#ffd76f" stop-opacity=".82"/><stop offset=".72" stop-color="#ff9f45" stop-opacity=".32"/><stop offset="1" stop-color="#ff9f45" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="120" cy="118" r="118" fill="url(#lsHalo)"/>
+<g fill="none">
+<circle cx="120" cy="118" r="103" stroke="#f5bd6d" stroke-opacity=".3" stroke-width="1.5"/>
+<circle cx="120" cy="118" r="96" stroke="#ffe2a9" stroke-opacity=".35" stroke-width="1" stroke-dasharray="1 7"/>
+</g>
+<g fill="#ffd58a" opacity=".74"><rect x="118" y="7" width="4" height="4"/><rect x="118" y="225" width="4" height="4"/><rect x="9" y="116" width="4" height="4"/><rect x="227" y="116" width="4" height="4"/></g>
+<g fill="#ffe8b2" opacity=".58"><rect x="56" y="52" width="2" height="2"/><rect x="84" y="38" width="2" height="2"/><rect x="104" y="28" width="2" height="2"/><rect x="138" y="26" width="2" height="2"/><rect x="160" y="42" width="2" height="2"/><rect x="180" y="60" width="2" height="2"/><rect x="198" y="92" width="2" height="2"/><rect x="34" y="94" width="2" height="2"/></g>
+<g fill="#0b363e">
+<rect x="76" y="144" width="88" height="4"/><rect x="60" y="148" width="120" height="4"/><rect x="48" y="152" width="144" height="4"/><rect x="40" y="156" width="160" height="4"/><rect x="36" y="160" width="168" height="4"/><rect x="40" y="164" width="160" height="4"/><rect x="48" y="168" width="144" height="4"/><rect x="60" y="172" width="120" height="4"/><rect x="76" y="176" width="88" height="4"/><rect x="94" y="180" width="52" height="4"/>
+</g>
+<g fill="#1c7375" opacity=".58">
+<rect x="56" y="156" width="40" height="2"/><rect x="148" y="156" width="40" height="2"/><rect x="44" y="166" width="56" height="2"/><rect x="148" y="166" width="48" height="2"/><rect x="84" y="176" width="72" height="2"/>
+</g>
+<g fill="#a9efe1" opacity=".52">
+<rect x="64" y="178" width="16" height="2"/><rect x="160" y="178" width="16" height="2"/><rect x="44" y="164" width="12" height="2"/><rect x="184" y="164" width="12" height="2"/><rect x="86" y="184" width="20" height="2"/><rect x="134" y="184" width="20" height="2"/><rect x="52" y="152" width="10" height="2" opacity=".7"/><rect x="178" y="150" width="10" height="2" opacity=".7"/>
+</g>
+<g>
+<path d="M68 152h24v2h10v2h8v2h4v2h2v10h-2v2h-4v2h-8v2h-22v2h-20v-2h-10v-2h-6v-2h-4v-2h-2v-10h2v-2h4v-2h6v-2h10v-2z" fill="#0b3f45"/>
+<path d="M68 154h24v2h8v2h8v8h-2v2h-6v2h-16v2h-18v-2h-8v-2h-4v-6h2v-2h4v-2h8z" fill="#1c775d"/>
+<rect x="66" y="154" width="26" height="2" fill="#69b966"/><rect x="58" y="158" width="10" height="2" fill="#329265"/><rect x="74" y="164" width="22" height="2" fill="#0e514f"/><path d="M100 162h12v4h-10v-2h-2z" fill="#0d3c45"/>
+</g>
+<g>
+<path d="M146 150h22v2h10v2h8v2h4v2h2v10h-2v2h-4v2h-8v2h-24v2h-14v-2h-10v-2h-6v-2h-2v-10h2v-2h4v-2h8v-2h10v-2z" fill="#0b3f45"/>
+<path d="M146 152h20v2h10v2h8v2h4v8h-2v2h-6v2h-16v2h-16v-2h-10v-2h-4v-8h2v-2h6v-2h8z" fill="#1b735b"/>
+<rect x="148" y="152" width="22" height="2" fill="#69b966"/><rect x="176" y="156" width="10" height="2" fill="#3c9c68"/><rect x="144" y="162" width="22" height="2" fill="#0e514f"/><path d="M142 158h-12v4h10v-2h2z" fill="#0d3c45"/>
+</g>
+<g opacity=".6">
+<rect x="108" y="148" width="24" height="3" fill="#ff7fa4"/><rect x="110" y="153" width="20" height="3" fill="#f46392" opacity=".8"/><rect x="112" y="158" width="16" height="3" fill="#ffd36e" opacity=".78"/><rect x="114" y="163" width="12" height="3" fill="#ff9d5b" opacity=".65"/><rect x="116" y="168" width="8" height="3" fill="#ffd67e" opacity=".5"/><rect x="117" y="173" width="6" height="2" fill="#fff0a8" opacity=".4"/>
+</g>
+<g transform="translate(0 8)" stroke-linejoin="miter" stroke-width="2">
+<polygon points="120,130 110,104 112,72 120,54 128,72 130,104" fill="#982a64" stroke="#53173d"/>
+<polygon points="120,132 102,112 92,84 106,64 118,92" fill="#a52e6c" stroke="#53173d"/>
+<polygon points="120,132 138,112 148,84 134,64 122,92" fill="#a52e6c" stroke="#53173d"/>
+<polygon points="120,132 92,118 68,98 80,80 108,98" fill="#c13c7e" stroke="#641b48"/>
+<polygon points="120,132 148,118 172,98 160,80 132,98" fill="#c13c7e" stroke="#641b48"/>
+<polygon points="120,134 88,134 56,124 66,108 102,114" fill="#aa306d" stroke="#5a1842"/>
+<polygon points="120,134 152,134 184,124 174,108 138,114" fill="#aa306d" stroke="#5a1842"/>
+<polygon points="120,134 96,132 74,120 88,102 114,112" fill="#df4c8d" stroke="#78234f"/>
+<polygon points="120,134 144,132 166,120 152,102 126,112" fill="#df4c8d" stroke="#78234f"/>
+<polygon points="120,138 96,142 76,134 88,118 112,122" fill="#f98cb0" stroke="#8f2955"/>
+<polygon points="120,138 144,142 164,134 152,118 128,122" fill="#f98cb0" stroke="#8f2955"/>
+<polygon points="120,141 100,136 94,122 104,109 120,100 136,109 146,122 140,136" fill="#ffc2ce" stroke="#a33163"/>
+<polygon points="120,136 108,132 104,122 112,114 120,108 128,114 136,122 132,132" fill="#ffe5dd"/>
+</g>
+<circle cx="120" cy="128" r="34" fill="url(#lsCore)"/>
+<g transform="translate(0 8)">
+<polygon points="120,88 111,107 110,118 114,125 126,125 130,118 129,107" fill="#ffb041" stroke="#8f3528" stroke-width="2"/>
+<polygon points="120,96 115,109 115,118 118,122 122,122 125,118 125,109" fill="#ffe37f"/>
+<rect x="118" y="107" width="4" height="11" fill="#fffada"/><rect x="118" y="118" width="4" height="3" fill="#ffeaa0"/>
+<g fill="#ffd26b"><rect x="102" y="98" width="2" height="2"/><rect x="136" y="94" width="2" height="2"/><rect x="92" y="108" width="2" height="2"/><rect x="146" y="106" width="2" height="2"/><rect x="111" y="86" width="2" height="2"/><rect x="129" y="84" width="2" height="2"/></g>
+</g>
+<g transform="translate(54 78)"><g class="spark sp1" fill="#ffe999"><rect x="-1" y="-6" width="2" height="12"/><rect x="-6" y="-1" width="12" height="2"/><rect x="-2" y="-2" width="4" height="4" fill="#fffde3"/></g></g>
+<g transform="translate(186 68)"><g class="spark sp2" fill="#ffe999"><rect x="-1" y="-6" width="2" height="12"/><rect x="-6" y="-1" width="12" height="2"/><rect x="-2" y="-2" width="4" height="4" fill="#fffde3"/></g></g>
+<g transform="translate(194 136)"><g class="spark sp3" fill="#ffe999"><rect x="-1" y="-5" width="2" height="10"/><rect x="-5" y="-1" width="10" height="2"/><rect x="-2" y="-2" width="4" height="4" fill="#fffde3"/></g></g>
+<g transform="translate(42 126)"><g class="spark sp4" fill="#ffe999"><rect x="-1" y="-5" width="2" height="10"/><rect x="-5" y="-1" width="10" height="2"/><rect x="-2" y="-2" width="4" height="4" fill="#fffde3"/></g></g>
+<g transform="translate(166 38)"><g class="spark sp5" fill="#ffe999"><rect x="-1" y="-5" width="2" height="10"/><rect x="-5" y="-1" width="10" height="2"/><rect x="-2" y="-2" width="4" height="4" fill="#fffde3"/></g></g>
+<g transform="translate(70 184)"><g class="spark sp6" fill="#ffe999"><rect x="-1" y="-4" width="2" height="8"/><rect x="-4" y="-1" width="8" height="2"/><rect x="-2" y="-2" width="4" height="4" fill="#fffde3"/></g></g>
+</svg>
+<span class="start-seal"><span>归</span><span>潮</span></span>
+</div>
+<p class="talisman-caption">一盏灯，照见归途</p>
+</div>
+</div>
+</section>
+</main>
+<footer id="siteFooter" class="site-footer" aria-label="作者版权声明">
+<p class="footer-copyright">© 2026 <strong class="footer-author">无极Ayaya</strong> · 保留所有权利 <span class="footer-separator" aria-hidden="true">·</span> 萤湾水市 <span class="footer-version" title="当前版本">v0.1</span></p>
+<p class="footer-contact"><span class="footer-label">邮箱</span><a href="mailto:lzytttttt@gmail.com" aria-label="发送邮件至 lzytttttt@gmail.com">lzytttttt@gmail.com</a><span class="footer-separator" aria-hidden="true">·</span><a href="https://github.com/lzytttttt" target="_blank" rel="noopener noreferrer" aria-label="访问无极Ayaya的 GitHub 个人主页">GitHub 个人主页</a></p>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

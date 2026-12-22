@@ -1,0 +1,211 @@
+{
+  "baseline": "_verification/baseline",
+  "candidate": "tests/output/vite-preview",
+  "files": [
+    {
+      "file": "book-map.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.434,
+      "pct_gt24": 0.93,
+      "pct_gt64": 0.09,
+      "max_channel_diff": 157,
+      "luma_delta_mean": 0.014,
+      "limits": {
+        "max_mae_rgb": 1.5,
+        "max_pct_gt24": 2.0
+      },
+      "ok": true
+    },
+    {
+      "file": "book-quest.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.231,
+      "pct_gt24": 0.47,
+      "pct_gt64": 0.05,
+      "max_channel_diff": 162,
+      "luma_delta_mean": 0.014,
+      "limits": {
+        "max_mae_rgb": 1.0,
+        "max_pct_gt24": 1.5
+      },
+      "ok": true
+    },
+    {
+      "file": "cake-success.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 1.012,
+      "pct_gt24": 2.25,
+      "pct_gt64": 0.54,
+      "max_channel_diff": 233,
+      "luma_delta_mean": 0.106,
+      "limits": {
+        "max_mae_rgb": 3.0,
+        "max_pct_gt24": 5.5
+      },
+      "ok": true
+    },
+    {
+      "file": "cake.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 1.052,
+      "pct_gt24": 2.34,
+      "pct_gt64": 0.26,
+      "max_channel_diff": 215,
+      "luma_delta_mean": 0.013,
+      "limits": {
+        "max_mae_rgb": 3.0,
+        "max_pct_gt24": 5.5
+      },
+      "ok": true
+    },
+    {
+      "file": "dialog-niangpopo.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.948,
+      "pct_gt24": 2.09,
+      "pct_gt64": 0.59,
+      "max_channel_diff": 226,
+      "luma_delta_mean": 0.003,
+      "limits": {
+        "max_mae_rgb": 3.0,
+        "max_pct_gt24": 5.0
+      },
+      "ok": true
+    },
+    {
+      "file": "dialog.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.579,
+      "pct_gt24": 0.74,
+      "pct_gt64": 0.49,
+      "max_channel_diff": 231,
+      "luma_delta_mean": 0.024,
+      "limits": {
+        "max_mae_rgb": 0.8,
+        "max_pct_gt24": 0.8
+      },
+      "ok": true
+    },
+    {
+      "file": "game-1440.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.247,
+      "pct_gt24": 0.47,
+      "pct_gt64": 0.24,
+      "max_channel_diff": 234,
+      "luma_delta_mean": 0.001,
+      "limits": {
+        "max_mae_rgb": 1.0,
+        "max_pct_gt24": 1.0
+      },
+      "ok": true
+    },
+    {
+      "file": "game-390.png",
+      "size": [
+        390,
+        844
+      ],
+      "mae_rgb": 2.874,
+      "pct_gt24": 3.84,
+      "pct_gt64": 2.69,
+      "max_channel_diff": 238,
+      "luma_delta_mean": 0.004,
+      "limits": {
+        "max_mae_rgb": 8.0,
+        "max_pct_gt24": 9.0
+      },
+      "ok": true
+    },
+    {
+      "file": "game-after-reload.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.155,
+      "pct_gt24": 0.39,
+      "pct_gt64": 0.04,
+      "max_channel_diff": 217,
+      "luma_delta_mean": 0.058,
+      "limits": {
+        "max_mae_rgb": 1.2,
+        "max_pct_gt24": 1.5
+      },
+      "ok": true
+    },
+    {
+      "file": "game-night.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.1,
+      "pct_gt24": 0.18,
+      "pct_gt64": 0.04,
+      "max_channel_diff": 235,
+      "luma_delta_mean": 0.009,
+      "limits": {
+        "max_mae_rgb": 0.8,
+        "max_pct_gt24": 0.8
+      },
+      "ok": true
+    },
+    {
+      "file": "start-1440.png",
+      "size": [
+        1440,
+        900
+      ],
+      "mae_rgb": 0.131,
+      "pct_gt24": 0.12,
+      "pct_gt64": 0.0,
+      "max_channel_diff": 89,
+      "luma_delta_mean": 0.003,
+      "limits": {
+        "max_mae_rgb": 0.5,
+        "max_pct_gt24": 0.3
+      },
+      "ok": true
+    },
+    {
+      "file": "start-390.png",
+      "size": [
+        390,
+        844
+      ],
+      "mae_rgb": 0.434,
+      "pct_gt24": 1.02,
+      "pct_gt64": 0.12,
+      "max_channel_diff": 175,
+      "luma_delta_mean": 0.002,
+      "limits": {
+        "max_mae_rgb": 0.6,
+        "max_pct_gt24": 0.5
+      },
+      "ok": false
+    }
+  ],
+  "missing_baseline": []
+}

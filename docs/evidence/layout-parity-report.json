@@ -1,0 +1,5378 @@
+[
+  {
+    "viewport": {
+      "name": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "mobile": false
+    },
+    "issues": [
+      "start .start-talisman rect[1] 235.7 vs 233"
+    ],
+    "original": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            60,
+            0,
+            1320,
+            900
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "657.219px 438.156px",
+            "paddingTop": "79.2px",
+            "paddingLeft": "86.4px",
+            "gap": "51.84px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            146.4,
+            188.8,
+            657.2,
+            522.4
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            146.4,
+            250,
+            521.1,
+            163
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            146.4,
+            563.2,
+            288,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "20.88px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            146.4,
+            449,
+            451.5,
+            70.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "18px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            855.4,
+            227,
+            438.2,
+            445.9
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "8px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            872.5,
+            235.7,
+            404,
+            404
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "404px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            146.4,
+            669.2,
+            468.9,
+            42.1
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "13.68px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "20px",
+            "paddingLeft": "0px",
+            "gap": "10px 32px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            146.4,
+            188.8,
+            227.2,
+            33.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "13.68px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "6.2928px",
+            "paddingLeft": "12.5856px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              608,
+              380
+            ]
+          },
+          "#tl": {
+            "rect": [
+              24,
+              24,
+              250.5,
+              144.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "10.56px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              1099,
+              24,
+              317,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "14.4px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              24,
+              830.9,
+              314.8,
+              45.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "14.4px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              605.2,
+              803.7,
+              229.5,
+              65.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              1230.2,
+              811.9,
+              185.8,
+              64.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "14.4px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              24,
+              24,
+              250.5,
+              84.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "12.48px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              24,
+              118.8,
+              180.5,
+              49.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "18.24px",
+              "gap": "8.208px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              1099,
+              24,
+              101.1,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "6.912px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              605.2,
+              803.7,
+              229.5,
+              65.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "20.736px",
+              "gap": "13.4784px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              1230.2,
+              811.9,
+              185.8,
+              64.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "20.736px",
+              "gap": "13.4784px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              24,
+              830.9,
+              314.8,
+              45.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "16.128px",
+              "gap": "9.6768px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              1358.4,
+              24,
+              57.6,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              1214.4,
+              24,
+              57.6,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              1286.4,
+              24,
+              57.6,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "1.2",
+        "scroll": [
+          1440,
+          900
+        ]
+      },
+      "errors": []
+    },
+    "vite": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            60,
+            0,
+            1320,
+            900
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "657.219px 438.156px",
+            "paddingTop": "79.2px",
+            "paddingLeft": "86.4px",
+            "gap": "51.84px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            146.4,
+            188.8,
+            657.2,
+            522.4
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            146.4,
+            250,
+            521.1,
+            163
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            146.4,
+            563.2,
+            288,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "20.88px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            146.4,
+            449,
+            451.5,
+            70.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "18px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            855.4,
+            227,
+            438.2,
+            445.9
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "8px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            872.5,
+            233,
+            404,
+            404
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "404px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            146.4,
+            669.2,
+            468.9,
+            42.1
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "13.68px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "20px",
+            "paddingLeft": "0px",
+            "gap": "10px 32px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            146.4,
+            188.8,
+            227.2,
+            33.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "13.68px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "6.2928px",
+            "paddingLeft": "12.5856px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              608,
+              380
+            ]
+          },
+          "#tl": {
+            "rect": [
+              24,
+              24,
+              250.5,
+              144.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "10.56px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              1099,
+              24,
+              317,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "14.4px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              24,
+              830.9,
+              314.8,
+              45.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "14.4px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              605.2,
+              803.7,
+              229.5,
+              65.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              1230.2,
+              811.9,
+              185.8,
+              64.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "14.4px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              24,
+              24,
+              250.5,
+              84.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "12.48px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              24,
+              118.8,
+              180.5,
+              49.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "18.24px",
+              "gap": "8.208px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              1099,
+              24,
+              101.1,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "6.912px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              605.2,
+              803.7,
+              229.5,
+              65.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "20.736px",
+              "gap": "13.4784px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              1230.2,
+              811.9,
+              185.8,
+              64.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "20.736px",
+              "gap": "13.4784px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              24,
+              830.9,
+              314.8,
+              45.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "16.128px",
+              "gap": "9.6768px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              1358.4,
+              24,
+              57.6,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              1214.4,
+              24,
+              57.6,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              1286.4,
+              24,
+              57.6,
+              56.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "19.2px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "1.2",
+        "scroll": [
+          1440,
+          900
+        ]
+      },
+      "errors": []
+    }
+  },
+  {
+    "viewport": {
+      "name": "desktop-1920",
+      "width": 1920,
+      "height": 1080,
+      "mobile": false
+    },
+    "issues": [],
+    "original": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            300,
+            0,
+            1320,
+            1080
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "643.188px 428.812px",
+            "paddingTop": "82px",
+            "paddingLeft": "92px",
+            "gap": "64px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            392,
+            272.9,
+            643.2,
+            534.3
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            392,
+            334.8,
+            555.5,
+            173.6
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            392,
+            658.6,
+            300,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "21px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            392,
+            544.4,
+            451.5,
+            70.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "18px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            1099.2,
+            316.8,
+            428.8,
+            446.4
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "8px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            1111.6,
+            323.5,
+            404,
+            404
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "404px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            392,
+            764.6,
+            476.2,
+            42.5
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "14px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "20px",
+            "paddingLeft": "0px",
+            "gap": "10px 32px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            392,
+            272.9,
+            232,
+            33.9
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "14px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "6.44px",
+            "paddingLeft": "12.88px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              1920,
+              1080
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              676,
+              380
+            ]
+          },
+          "#tl": {
+            "rect": [
+              28,
+              28,
+              285.9,
+              167.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "12.32px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              1522.8,
+              28,
+              369.3,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "16.8px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              28,
+              999.4,
+              365,
+              52.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "16.8px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              826.4,
+              968.3,
+              267.2,
+              75.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              1675.8,
+              977.9,
+              216.2,
+              74.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "16.8px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              28,
+              28,
+              285.9,
+              97.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "14.56px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              28,
+              137.9,
+              209.9,
+              57.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "21.28px",
+              "gap": "9.576px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              1522.8,
+              28,
+              117.3,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "8.064px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              826.4,
+              968.3,
+              267.2,
+              75.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "24.192px",
+              "gap": "15.7248px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              1675.8,
+              977.9,
+              216.2,
+              74.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "24.192px",
+              "gap": "15.7248px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              28,
+              999.4,
+              365,
+              52.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "18.816px",
+              "gap": "11.2896px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              1824.8,
+              28,
+              67.2,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              1656.8,
+              28,
+              67.2,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              1740.8,
+              28,
+              67.2,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "1.4",
+        "scroll": [
+          1920,
+          1080
+        ]
+      },
+      "errors": []
+    },
+    "vite": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            300,
+            0,
+            1320,
+            1080
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "643.188px 428.812px",
+            "paddingTop": "82px",
+            "paddingLeft": "92px",
+            "gap": "64px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            392,
+            272.9,
+            643.2,
+            534.3
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            392,
+            334.8,
+            555.5,
+            173.6
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            392,
+            658.6,
+            300,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "21px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            392,
+            544.4,
+            451.5,
+            70.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "18px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            1099.2,
+            316.8,
+            428.8,
+            446.4
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "8px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            1111.6,
+            323.2,
+            404,
+            404
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "404px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            392,
+            764.6,
+            476.2,
+            42.5
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "14px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "20px",
+            "paddingLeft": "0px",
+            "gap": "10px 32px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            392,
+            272.9,
+            232,
+            33.9
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "14px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "6.44px",
+            "paddingLeft": "12.88px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              1920,
+              1080
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              676,
+              380
+            ]
+          },
+          "#tl": {
+            "rect": [
+              28,
+              28,
+              285.9,
+              167.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "12.32px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              1522.8,
+              28,
+              369.3,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "16.8px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              28,
+              999.4,
+              365,
+              52.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "16.8px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              826.4,
+              968.3,
+              267.2,
+              75.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              1675.8,
+              977.9,
+              216.2,
+              74.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "16.8px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              28,
+              28,
+              285.9,
+              97.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "14.56px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              28,
+              137.9,
+              209.9,
+              57.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "21.28px",
+              "gap": "9.576px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              1522.8,
+              28,
+              117.3,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "8.064px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              826.4,
+              968.3,
+              267.2,
+              75.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "24.192px",
+              "gap": "15.7248px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              1675.8,
+              977.9,
+              216.2,
+              74.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "24.192px",
+              "gap": "15.7248px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              28,
+              999.4,
+              365,
+              52.6
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "18.816px",
+              "gap": "11.2896px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              1824.8,
+              28,
+              67.2,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              1656.8,
+              28,
+              67.2,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              1740.8,
+              28,
+              67.2,
+              66.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "22.4px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "1.4",
+        "scroll": [
+          1920,
+          1080
+        ]
+      },
+      "errors": []
+    }
+  },
+  {
+    "viewport": {
+      "name": "laptop-1024",
+      "width": 1024,
+      "height": 768,
+      "mobile": false
+    },
+    "issues": [],
+    "original": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            1024,
+            768
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            1024,
+            768
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "549.984px 334.781px",
+            "paddingTop": "56.32px",
+            "paddingLeft": "51.2px",
+            "gap": "36.864px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            51.2,
+            176.4,
+            550,
+            415.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            51.2,
+            224.9,
+            370.6,
+            116
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            51.2,
+            458.9,
+            252,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "18px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            51.2,
+            368.6,
+            363.7,
+            56.5
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "14.5px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            638,
+            197.9,
+            334.8,
+            372.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "8px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            638,
+            206.5,
+            334.8,
+            334.8
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "334.781px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            51.2,
+            555.8,
+            402.1,
+            35.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "16.384px",
+            "paddingLeft": "0px",
+            "gap": "10px 24.576px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            51.2,
+            176.4,
+            186.8,
+            27
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "11px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "5.06px",
+            "paddingLeft": "10.12px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              1024,
+              768
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              526,
+              395
+            ]
+          },
+          "#tl": {
+            "rect": [
+              17.1,
+              17.1,
+              179.6,
+              105
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "7.50933px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              778.1,
+              17.1,
+              228.9,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "10.24px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              17.1,
+              718.8,
+              220.7,
+              32.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "10.24px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              429.8,
+              698.3,
+              164.3,
+              47.5
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              873.7,
+              704.2,
+              133.3,
+              46.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "10.24px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              17.1,
+              17.1,
+              179.6,
+              61
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "8.87467px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              17.1,
+              85.6,
+              136.3,
+              36.4
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.9707px",
+              "gap": "5.8368px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              778.1,
+              17.1,
+              75.3,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "4.9152px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              429.8,
+              698.3,
+              164.3,
+              47.5
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "14.7456px",
+              "gap": "9.58464px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              873.7,
+              704.2,
+              133.3,
+              46.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "14.7456px",
+              "gap": "9.58464px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              17.1,
+              718.8,
+              220.7,
+              32.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "11.4688px",
+              "gap": "6.88128px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              966,
+              17.1,
+              41,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              863.6,
+              17.1,
+              41,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              914.8,
+              17.1,
+              41,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.8533333333333334",
+        "scroll": [
+          1024,
+          768
+        ]
+      },
+      "errors": []
+    },
+    "vite": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            1024,
+            768
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            1024,
+            768
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "549.984px 334.781px",
+            "paddingTop": "56.32px",
+            "paddingLeft": "51.2px",
+            "gap": "36.864px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            51.2,
+            176.4,
+            550,
+            415.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            51.2,
+            224.9,
+            370.6,
+            116
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            51.2,
+            458.9,
+            252,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "18px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            51.2,
+            368.6,
+            363.7,
+            56.5
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "14.5px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            638,
+            197.9,
+            334.8,
+            372.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "8px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            638,
+            206.4,
+            334.8,
+            334.8
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "334.781px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            51.2,
+            555.8,
+            402.1,
+            35.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "16.384px",
+            "paddingLeft": "0px",
+            "gap": "10px 24.576px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            51.2,
+            176.4,
+            186.8,
+            27
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "11px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "5.06px",
+            "paddingLeft": "10.12px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              1024,
+              768
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              526,
+              395
+            ]
+          },
+          "#tl": {
+            "rect": [
+              17.1,
+              17.1,
+              179.6,
+              105
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "7.50933px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              778.1,
+              17.1,
+              228.9,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "10.24px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              17.1,
+              718.8,
+              220.7,
+              32.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "10.24px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              429.8,
+              698.3,
+              164.3,
+              47.5
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              873.7,
+              704.2,
+              133.3,
+              46.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "10.24px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              17.1,
+              17.1,
+              179.6,
+              61
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "8.87467px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              17.1,
+              85.6,
+              136.3,
+              36.4
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.9707px",
+              "gap": "5.8368px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              778.1,
+              17.1,
+              75.3,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "4.9152px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              429.8,
+              698.3,
+              164.3,
+              47.5
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "14.7456px",
+              "gap": "9.58464px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              873.7,
+              704.2,
+              133.3,
+              46.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "14.7456px",
+              "gap": "9.58464px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              17.1,
+              718.8,
+              220.7,
+              32.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "11.4688px",
+              "gap": "6.88128px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              966,
+              17.1,
+              41,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              863.6,
+              17.1,
+              41,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              914.8,
+              17.1,
+              41,
+              40.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.6533px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.8533333333333334",
+        "scroll": [
+          1024,
+          768
+        ]
+      },
+      "errors": []
+    }
+  },
+  {
+    "viewport": {
+      "name": "landscape-844",
+      "width": 844,
+      "height": 390,
+      "mobile": false
+    },
+    "issues": [],
+    "original": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "530.344px 253.641px",
+            "paddingTop": "14px",
+            "paddingLeft": "24px",
+            "gap": "12px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            24,
+            96.4,
+            530.3,
+            197.3
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            24,
+            123.4,
+            227.3,
+            71.1
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            24,
+            251.6,
+            190,
+            42
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "15px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "16px",
+            "gap": "8px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            24,
+            202.4,
+            301,
+            37.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            566.3,
+            135,
+            253.6,
+            120
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            633.2,
+            135.5,
+            120,
+            120
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "120px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "style": {
+            "display": "none",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "15px",
+            "paddingLeft": "0px",
+            "gap": "10px 20.256px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            24,
+            96.4,
+            145.7,
+            21
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "10px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "2.5px",
+            "paddingLeft": "6.5px",
+            "gap": "6px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              844,
+              390
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              785,
+              363
+            ]
+          },
+          "#tl": {
+            "rect": [
+              15.2,
+              15.2,
+              168.8,
+              98.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              623,
+              15.2,
+              205.8,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              15.2,
+              374.8,
+              0,
+              0
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              348.6,
+              333.3,
+              146.8,
+              42.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              709.7,
+              333.9,
+              119.1,
+              42.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              15.2,
+              15.2,
+              168.8,
+              58.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "8.45px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              15.2,
+              78.5,
+              126.9,
+              34.8
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.35px",
+              "gap": "5.5575px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              623,
+              15.2,
+              70.8,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "4.68px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              348.6,
+              333.3,
+              146.8,
+              42.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.1328px",
+              "gap": "8.53632px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              709.7,
+              333.9,
+              119.1,
+              42.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.1328px",
+              "gap": "8.53632px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "10.2144px",
+              "gap": "6.12864px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              789.8,
+              15.2,
+              39,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              699.8,
+              15.2,
+              39,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              744.8,
+              15.2,
+              39,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.76",
+        "scroll": [
+          844,
+          390
+        ]
+      },
+      "errors": []
+    },
+    "vite": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            844,
+            390
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "530.344px 253.641px",
+            "paddingTop": "14px",
+            "paddingLeft": "24px",
+            "gap": "12px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            24,
+            96.4,
+            530.3,
+            197.3
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            24,
+            123.4,
+            227.3,
+            71.1
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            24,
+            251.6,
+            190,
+            42
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "15px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "16px",
+            "gap": "8px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            24,
+            202.4,
+            301,
+            37.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            566.3,
+            135,
+            253.6,
+            120
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            633.2,
+            135.4,
+            120,
+            120
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "120px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "style": {
+            "display": "none",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "15px",
+            "paddingLeft": "0px",
+            "gap": "10px 20.256px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            24,
+            96.4,
+            145.7,
+            21
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "10px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "2.5px",
+            "paddingLeft": "6.5px",
+            "gap": "6px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              844,
+              390
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              785,
+              363
+            ]
+          },
+          "#tl": {
+            "rect": [
+              15.2,
+              15.2,
+              168.8,
+              98.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              623,
+              15.2,
+              205.8,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              15.2,
+              374.8,
+              0,
+              0
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              348.6,
+              333.3,
+              146.8,
+              42.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              709.7,
+              333.9,
+              119.1,
+              42.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              15.2,
+              15.2,
+              168.8,
+              58.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "8.45px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              15.2,
+              78.5,
+              126.9,
+              34.8
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.35px",
+              "gap": "5.5575px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              623,
+              15.2,
+              70.8,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "4.68px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              348.6,
+              333.3,
+              146.8,
+              42.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.1328px",
+              "gap": "8.53632px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              709.7,
+              333.9,
+              119.1,
+              42.1
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13.1328px",
+              "gap": "8.53632px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "10.2144px",
+              "gap": "6.12864px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              789.8,
+              15.2,
+              39,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              699.8,
+              15.2,
+              39,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              744.8,
+              15.2,
+              39,
+              38.3
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.76",
+        "scroll": [
+          844,
+          390
+        ]
+      },
+      "errors": []
+    }
+  },
+  {
+    "viewport": {
+      "name": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "mobile": true
+    },
+    "issues": [
+      "start .start-talisman rect[1] 126.2 vs 128.1"
+    ],
+    "original": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "343.219px",
+            "paddingTop": "54.016px",
+            "paddingLeft": "23.4px",
+            "gap": "13.504px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            23.4,
+            353.6,
+            343.2,
+            362.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            71.9,
+            392.9,
+            246.2,
+            83.7
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            69,
+            595.9,
+            252,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "18px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            23.4,
+            493.5,
+            343.2,
+            82.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "14.82px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            97.9,
+            127.6,
+            194.1,
+            212.5
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            97.9,
+            126.2,
+            194.1,
+            194.1
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "194.109px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "style": {
+            "display": "none",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "14px",
+            "paddingLeft": "0px",
+            "gap": "8px 18px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            110.2,
+            353.6,
+            169.7,
+            25.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "11px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "4.4px",
+            "paddingLeft": "8.8px",
+            "gap": "8px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              278,
+              602
+            ]
+          },
+          "#tl": {
+            "rect": [
+              10,
+              10,
+              151,
+              91
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              230.9,
+              10,
+              149.1,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              10,
+              834,
+              0,
+              0
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              12,
+              776.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              270,
+              776.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              10,
+              10,
+              151,
+              52.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.5px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              10,
+              67.7,
+              117.2,
+              33.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "11.7px",
+              "gap": "5.265px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              230.9,
+              10,
+              65,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "4.68px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              12,
+              776.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              270,
+              776.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "10.2144px",
+              "gap": "6.12864px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              300.9,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              343,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.76",
+        "scroll": [
+          390,
+          844
+        ]
+      },
+      "errors": []
+    },
+    "vite": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "343.219px",
+            "paddingTop": "54.016px",
+            "paddingLeft": "23.4px",
+            "gap": "13.504px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            23.4,
+            353.6,
+            343.2,
+            362.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            71.9,
+            392.9,
+            246.2,
+            83.7
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            69,
+            595.9,
+            252,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "18px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            23.4,
+            493.5,
+            343.2,
+            82.2
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "14.82px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            97.9,
+            127.6,
+            194.1,
+            212.5
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            97.9,
+            128.1,
+            194.1,
+            194.1
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "194.109px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "style": {
+            "display": "none",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "14px",
+            "paddingLeft": "0px",
+            "gap": "8px 18px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            110.2,
+            353.6,
+            169.7,
+            25.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "11px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "4.4px",
+            "paddingLeft": "8.8px",
+            "gap": "8px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              278,
+              602
+            ]
+          },
+          "#tl": {
+            "rect": [
+              10,
+              10,
+              151,
+              91
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              230.9,
+              10,
+              149.1,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              10,
+              834,
+              0,
+              0
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              12,
+              776.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              270,
+              776.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              10,
+              10,
+              151,
+              52.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.5px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              10,
+              67.7,
+              117.2,
+              33.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "11.7px",
+              "gap": "5.265px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              230.9,
+              10,
+              65,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "4.68px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              12,
+              776.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              270,
+              776.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "10.2144px",
+              "gap": "6.12864px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              300.9,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              343,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.76",
+        "scroll": [
+          390,
+          844
+        ]
+      },
+      "errors": []
+    }
+  },
+  {
+    "viewport": {
+      "name": "mobile-360",
+      "width": 360,
+      "height": 640,
+      "mobile": true
+    },
+    "issues": [
+      "start .start-talisman rect[1] 79.9 vs 81.7"
+    ],
+    "original": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            360,
+            640
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            360,
+            640
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "316px",
+            "paddingTop": "22px",
+            "paddingLeft": "22px",
+            "gap": "2px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            22,
+            228.7,
+            316,
+            330.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            62.2,
+            261.5,
+            235.6,
+            81.1
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            54,
+            446.1,
+            252,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "18px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            22,
+            354.6,
+            316,
+            75.6
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "14px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            87.3,
+            81.1,
+            185.4,
+            145.6
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            116,
+            79.9,
+            128,
+            128
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "128px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "style": {
+            "display": "none",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "14px",
+            "paddingLeft": "0px",
+            "gap": "8px 18px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            96.3,
+            228.7,
+            167.5,
+            24.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "11px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "3.85px",
+            "paddingLeft": "7.7px",
+            "gap": "8px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              360,
+              640
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              339,
+              602
+            ]
+          },
+          "#tl": {
+            "rect": [
+              10,
+              10,
+              151,
+              91
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              200.9,
+              10,
+              149.1,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              10,
+              630,
+              0,
+              0
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              12,
+              572.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              240,
+              572.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              10,
+              10,
+              151,
+              52.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.5px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              10,
+              67.7,
+              117.2,
+              33.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "11.7px",
+              "gap": "5.265px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              200.9,
+              10,
+              65,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "4.68px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              12,
+              572.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              240,
+              572.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "10.2144px",
+              "gap": "6.12864px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              270.9,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              313,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.76",
+        "scroll": [
+          360,
+          640
+        ]
+      },
+      "errors": []
+    },
+    "vite": {
+      "start": {
+        "#startScreen": {
+          "rect": [
+            0,
+            0,
+            360,
+            640
+          ],
+          "style": {
+            "display": "block",
+            "position": "fixed",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-shell": {
+          "rect": [
+            0,
+            0,
+            360,
+            640
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "316px",
+            "paddingTop": "22px",
+            "paddingLeft": "22px",
+            "gap": "2px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-copy": {
+          "rect": [
+            22,
+            228.7,
+            316,
+            330.2
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startTitle": {
+          "rect": [
+            62.2,
+            261.5,
+            235.6,
+            81.1
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "32px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        "#startBtn": {
+          "rect": [
+            54,
+            446.1,
+            252,
+            62
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "18px",
+            "fontFamily": "\"Noto Serif CJK SC\", \"Source Han Serif SC\", \"Songti SC\", SimSun, serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "26px",
+            "gap": "11px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-lede": {
+          "rect": [
+            22,
+            354.6,
+            316,
+            75.6
+          ],
+          "style": {
+            "display": "block",
+            "position": "static",
+            "fontSize": "14px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-visual": {
+          "rect": [
+            87.3,
+            81.1,
+            185.4,
+            145.6
+          ],
+          "style": {
+            "display": "flex",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-talisman": {
+          "rect": [
+            116,
+            81.7,
+            128,
+            128
+          ],
+          "style": {
+            "display": "grid",
+            "position": "relative",
+            "fontSize": "16px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "128px",
+            "paddingTop": "0px",
+            "paddingLeft": "0px",
+            "gap": "normal",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-tips": {
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "style": {
+            "display": "none",
+            "position": "static",
+            "fontSize": "12px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "14px",
+            "paddingLeft": "0px",
+            "gap": "8px 18px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        },
+        ".start-kicker": {
+          "rect": [
+            96.3,
+            228.7,
+            167.5,
+            24.8
+          ],
+          "style": {
+            "display": "flex",
+            "position": "static",
+            "fontSize": "11px",
+            "fontFamily": "\"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+            "gridTemplateColumns": "none",
+            "paddingTop": "3.85px",
+            "paddingLeft": "7.7px",
+            "gap": "8px",
+            "visibility": "visible",
+            "opacity": "1"
+          }
+        }
+      },
+      "hud": {
+        "elements": {
+          "#game": {
+            "rect": [
+              0,
+              0,
+              360,
+              640
+            ],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "fontSize": "16px",
+              "gap": "normal"
+            },
+            "hidden": false,
+            "canvas": [
+              339,
+              602
+            ]
+          },
+          "#tl": {
+            "rect": [
+              10,
+              10,
+              151,
+              91
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#tr": {
+            "rect": [
+              200.9,
+              10,
+              149.1,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "5px"
+            },
+            "hidden": false
+          },
+          "#bl": {
+            "rect": [
+              10,
+              630,
+              0,
+              0
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#bc": {
+            "rect": [
+              12,
+              572.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9px"
+            },
+            "hidden": false
+          },
+          "#br": {
+            "rect": [
+              240,
+              572.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "12.16px",
+              "gap": "9.12px"
+            },
+            "hidden": false
+          },
+          "#location": {
+            "rect": [
+              10,
+              10,
+              151,
+              52.7
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.5px"
+            },
+            "hidden": false
+          },
+          "#goal": {
+            "rect": [
+              10,
+              67.7,
+              117.2,
+              33.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "11.7px",
+              "gap": "5.265px"
+            },
+            "hidden": false
+          },
+          "#money": {
+            "rect": [
+              200.9,
+              10,
+              65,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "4.68px"
+            },
+            "hidden": false
+          },
+          "#action": {
+            "rect": [
+              12,
+              572.1,
+              109.4,
+              43.9
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#south": {
+            "rect": [
+              240,
+              572.8,
+              110,
+              43.2
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "6.24px"
+            },
+            "hidden": false
+          },
+          "#guide": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "10.2144px",
+              "gap": "6.12864px"
+            },
+            "hidden": false
+          },
+          "#full": {
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#book": {
+            "rect": [
+              270.9,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          },
+          "#sound": {
+            "rect": [
+              313,
+              10,
+              37,
+              37
+            ],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "fontSize": "13px",
+              "gap": "normal"
+            },
+            "hidden": false
+          }
+        },
+        "k": "0.76",
+        "scroll": [
+          360,
+          640
+        ]
+      },
+      "errors": []
+    }
+  }
+]

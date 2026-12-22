@@ -1,0 +1,13 @@
+{
+  "desktop-1440": {
+    "mae_rgb": 0.0154,
+    "max_channel_diff": 36,
+    "pct_pixels_diff_gt_24": 0.0011
+  },
+  "mobile-390": {
+    "mae_rgb": 0.0323,
+    "max_channel_diff": 5,
+    "pct_pixels_diff_gt_24": 0.0
+  },
+  "method": "Playwright addStyleTag: *,*::before,*::after { animation: none !important; transition: none !important } on both original and Vite start screens; RGB absolute pixel diff (0-255)"
+}
