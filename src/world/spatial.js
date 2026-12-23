@@ -1,6 +1,7 @@
 // Pure walkability and dock queries. No UI, gameplay or render dependencies beyond world geometry.
 import { WW, abs, bridges, max, nearest } from '../core/math.js';
 import { landings } from '../data/world.js';
+import { terrain } from '../game/terrain.js';
 import { boats } from './registries.js';
 export const byBridge = (x) => bridges.find((b) => abs(b - x) <= 24);
 export const bank = (y) => y < 298 ? 0 : 1;
@@ -8,7 +9,7 @@ export function landing(x,z){return nearest(landings.filter(d=>z==null||d.z===z)
 export function canWalk(x,y){
 if(x<22||x>WW-22||y<174||y>704)return false;
 if(y<=215)return true;
-if(y<389)return !!byBridge(x);
+if(y<389)return !!byBridge(x)||terrain.walkableAt(x,y);
 if(y<418)return !(x>1025&&x<1176);
 if(y<=437)return true;
 if(x<421){
@@ -45,7 +46,8 @@ if(x>=1858&&x<1985&&abs(y-(622+(x-1857)*.15))<=14)return true;
 return x>=1970&&x<=2113&&abs(y-(641-(x-1979)*.192))<=14
 }
 export function clearKeel(x,y){
-if(x<57||x>WW-59||y<253||y>351)return false;
-for(let b of boats)if(!b.speed&&abs(x-b.x)<(100+b.w)*.43&&abs(y-b.y)<16)return false;
-return true
+ if(x<57||x>WW-59||y<253||y>351)return false;
+ if(terrain.blocksArea(x,y,44,12))return false;
+ for(let b of boats)if(!b.speed&&abs(x-b.x)<(100+b.w)*.43&&abs(y-b.y)<16)return false;
+ return true
 }

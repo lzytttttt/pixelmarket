@@ -9,6 +9,7 @@ import { landings } from '../data/world.js';
 import { commands } from '../game/commands.js';
 import { P, runtime, session } from '../game/session.js';
 import { save, store } from '../game/state.js';
+import { terrain } from '../game/terrain.js';
 import { $ } from '../ui/dom.js';
 import { notice } from '../ui/toast.js';
 import { field } from './regions.js';
@@ -54,12 +55,16 @@ export function node(x,y,cb){session.nav.push({x,y,cb})}
 // Small four-pixel path grid. Smooth a shortest path only when the entire segment is on the deck.
 export const cols=WW/4,rows=HH/4,grid=new Uint8Array(rows*cols),back=new Int32Array(grid.length),queue=new Int32Array(grid.length);
 export let traced=false;
+let tracedVersion=-1;
 export const cell=i=>({x:i%cols*4,y:floor(i/cols)*4});
-export function snapWalk(x,y){
-if(!traced){
+function ensureGrid(){
+if(traced&&tracedVersion===terrain.version)return;
+grid.fill(0);
 for(let y=172;y<=704;y+=4)for(let x=20;x<=2140;x+=4)if(canWalk(x,y))grid[y/4*cols+x/4]=1;
-traced=true
+traced=true;tracedVersion=terrain.version
 }
+export function snapWalk(x,y){
+ensureGrid();
 let k=round(y/4)*cols+round(x/4);if(grid[k])return k;
 let best=Infinity,which=0;
 for(let i=0;i<grid.length;i++)if(grid[i]){
@@ -184,19 +189,21 @@ p.dir=dx===1?'r':'l';if(canWalk(tx,p.y))p.x=clamp(tx,22,WW-22)
 }p.step=floor((t+p.phase)*5)%4
 }
 for(let b of boats){
-if(!b.speed)continue;
-if(b.base==null)b.base=b.y;
-let newX=b.x+b.face*b.speed*dt,edge=(newX<b.limit1||newX>b.limit2);
-if(edge){b.face*=-1;newX=clamp(newX,b.limit1,b.limit2)}
-let avoid=[...boats.filter(o=>o!==b&&(!o.speed||o.phase<b.phase)),P.aboard?runtime.skiff:runtime.emptySkiff];
-let best=1e6,yy=b.base;
-for(let Y=259;Y<=349;Y+=5){
-let cost=abs(Y-b.base)*.2+abs(Y-b.y)*.16;
-for(let o of avoid){let d=abs(o.x-newX),gap=(o.w+b.w)/2;
-if(d>gap+25)continue;let k=clamp((gap+25-d)/25,0,1);
-cost+=k*max(0,28-abs(o.y-Y))*2}
-if(cost<best){best=cost;yy=Y}
-}b.y+=clamp(yy-b.y,-dt*14,dt*14);b.x=newX
+ if(!b.speed)continue;
+ if(b.base==null)b.base=b.y;
+ let newX=b.x+b.face*b.speed*dt,edge=(newX<b.limit1||newX>b.limit2);
+ let wall=terrain.blocksArea(newX,b.y,b.w/2+10,22);
+ if(edge||wall){b.face*=-1;newX=clamp(b.x,b.limit1,b.limit2)}
+ let avoid=[...boats.filter(o=>o!==b&&(!o.speed||o.phase<b.phase)),P.aboard?runtime.skiff:runtime.emptySkiff];
+ let best=1e6,yy=b.y,open=false;
+ for(let Y=259;Y<=349;Y+=5){
+ let cost=abs(Y-b.base)*.2+abs(Y-b.y)*.16;
+ if(terrain.blocksArea(newX,Y,b.w/2+10,22))continue;
+ for(let o of avoid){let d=abs(o.x-newX),gap=(o.w+b.w)/2;
+ if(d>gap+25)continue;let k=clamp((gap+25-d)/25,0,1);
+ cost+=k*max(0,28-abs(o.y-Y))*2}
+ if(cost<best){best=cost;yy=Y;open=true}
+ }if(!open)continue;b.y+=clamp(yy-b.y,-dt*14,dt*14);b.x=newX
 }}
 export function pickAt(x,y){
 let best=1e9,res=null;
@@ -228,7 +235,7 @@ if(session.cut>=0||session.mode)return;
 let o=pickAt(x,y);
 if(o){if(o===nearestAction()){stopPath();act(o)}else route(o);return}
 stopPath();
-if(y>215&&y<389&&(!byBridge(x)||P.aboard)){afloat(x,y)}
-else{let Y=y<216?clamp(y,174,215):y>=389?clamp(y,389,701):y;
-onFoot(x,Y)}
+ if(y>215&&y<389&&(!byBridge(x)||P.aboard)&&!terrain.walkableAt(x,y)){afloat(x,y)}
+ else{let Y=y<216?clamp(y,174,215):y>=389?clamp(y,389,701):y;
+ onFoot(x,Y)}
 }

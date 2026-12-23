@@ -12,10 +12,22 @@ import { openBook } from '../ui/book.js';
 import { dismiss, panel, release, veil } from '../ui/dialog.js';
 import { $ } from '../ui/dom.js';
 import { toggleTime } from '../ui/hud.js';
+import {
+  closeTerrain,
+  initTerrainUI,
+  openTerrain,
+  setTerrainTool,
+  terrainHoverClear,
+  terrainPointerDown,
+  terrainPointerMove,
+  terrainPointerUp,
+  undoBuildAction,
+} from '../ui/terrain.js';
 import { notice } from '../ui/toast.js';
 import { camera } from '../world/camera.js';
 import { act, nearestAction, pickAt, stopPath, targetAt, toggleCruise } from '../world/controller.js';
 export function initInput(hooks) {
+  initTerrainUI();
   function mapPos(e) {
     const b = main.getBoundingClientRect();
     return {
@@ -25,7 +37,15 @@ export function initInput(hooks) {
   }
 
   main.addEventListener('pointerdown', (e) => {
-    if (e.button !== 0 || session.mode || session.cut >= 0) return;
+    if (e.button !== 0 || session.cut >= 0) return;
+    if (session.mode === 'terrain') {
+      if (terrainPointerDown(e, mapPos(e))) {
+        main.setPointerCapture(e.pointerId);
+        $('tip').hidden = true;
+      }
+      return;
+    }
+    if (session.mode) return;
     session.pointer = {
       id: e.pointerId,
       x: e.clientX,
@@ -39,6 +59,12 @@ export function initInput(hooks) {
   });
 
   main.addEventListener('pointermove', (e) => {
+    if (session.mode === 'terrain') {
+      terrainPointerMove(e, mapPos(e));
+      main.style.cursor = 'crosshair';
+      $('tip').hidden = true;
+      return;
+    }
     if (session.mode || session.cut >= 0) return;
     const pointer = session.pointer;
     if (!pointer) {
@@ -74,6 +100,10 @@ export function initInput(hooks) {
   });
 
   main.addEventListener('pointerup', (e) => {
+    if (session.mode === 'terrain') {
+      terrainPointerUp(e);
+      return;
+    }
     const pointer = session.pointer;
     if (!pointer || pointer.id !== e.pointerId) return;
     const { drag, pos } = pointer;
@@ -84,10 +114,16 @@ export function initInput(hooks) {
     session.hover = null;
     if (!drag) targetAt(pos.x, pos.y);
   });
-  main.addEventListener('pointercancel', release);
+  main.addEventListener('pointercancel', (e) => {
+    if (session.mode === 'terrain') {
+      terrainPointerUp(e);
+      terrainHoverClear();
+    } else release();
+  });
   main.addEventListener('pointerleave', () => {
     $('tip').hidden = true;
     session.hover = null;
+    if (session.mode === 'terrain') terrainHoverClear();
   });
 
   function fullscreen() {
@@ -130,6 +166,7 @@ export function initInput(hooks) {
     if (e.repeat) return;
     if (k === 'escape') {
       if (session.cut >= 0) finishNight();
+      else if (session.mode === 'terrain') closeTerrain();
       else if (session.mode) dismiss();
       else stopPath();
       return;
@@ -150,6 +187,19 @@ export function initInput(hooks) {
     if (k === 'm') {
       if (session.mode === 'book') dismiss();
       else if (!session.mode) openBook(0);
+      return;
+    }
+    if (k === 'b') {
+      if (session.mode === 'terrain') closeTerrain();
+      else if (!session.mode) openTerrain();
+      return;
+    }
+    if (session.mode === 'terrain') {
+      if (k === '1') setTerrainTool('plank');
+      else if (k === '2') setTerrainTool('lotus');
+      else if (k === '3') setTerrainTool('erase');
+      else if (k === 'z') undoBuildAction();
+      else if (k === 'a' || k === 'arrowleft' || k === 'd' || k === 'arrowright') session.keys[k] = true;
       return;
     }
     if (session.mode) {
@@ -182,13 +232,23 @@ export function initInput(hooks) {
   window.addEventListener('keyup', (e) => {
     session.keys[e.key.toLowerCase()] = false;
   });
-  window.addEventListener('blur', release);
+  window.addEventListener('blur', () => {
+    if (session.mode === 'terrain') {
+      terrainPointerUp(null);
+      terrainHoverClear();
+    }
+    release();
+  });
   window.addEventListener('resize', () => {
     resize();
     camera(true);
   });
   window.addEventListener('pagehide', save);
   document.addEventListener('visibilitychange', () => {
+    if (session.mode === 'terrain') {
+      terrainPointerUp(null);
+      terrainHoverClear();
+    }
     release();
     if (ac && audioOn) {
       if (document.hidden) ac.suspend();

@@ -4,6 +4,7 @@ import './styles/overlays.css';
 import './styles/responsive.css';
 import './styles/start-screen.css';
 import './styles/site-footer.css';
+import './styles/terrain.css';
 
 bootstrap().catch((error) => {
   console.error('[萤湾水市] 启动失败：', error);

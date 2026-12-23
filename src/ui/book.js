@@ -4,9 +4,11 @@ import { foods, tours } from '../data/content.js';
 import { landings } from '../data/world.js';
 import { P, runtime, session } from '../game/session.js';
 import { initial, progress, questIDs, save, store, taskName } from '../game/state.js';
+import { resetTerrain } from '../game/terrain.js';
 import { dismiss, modal, panel, say } from './dialog.js';
 import { icon } from './icons.js';
 import { drawMap } from './map.js';
+import { openTerrain } from './terrain.js';
 import { notice } from './toast.js';
 import { camera } from '../world/camera.js';
 import { moor, route, stopPath } from '../world/controller.js';
@@ -45,6 +47,7 @@ s='<h3>初到萤湾</h3><p class="fine">点地面移动，点人物自动走近�
 s+=row('walk','WASD 或方向键移动','按住 Shift 加速。点地标或按 N 打开南岸游笺。','',dismiss);
 s+=row('boat','E 或空格 · 交谈、登船、靠岸','在绿旗旁登船或靠岸。船上按 C 开关自动巡游。','',dismiss);
 s+=row('book','M 手记　T 昼夜　V 声音　F 全屏','点击左上角时钟切换昼夜。按 Esc 关闭对话或取消引路。','',dismiss);
+s+=row('build','B 潮间营造','在两岸浅水带铺木栈、种莲田；点按或拖动落笔，Z 撤销，Esc 完成。','去营造 ›',openTerrain);
 s+=row('lamp',store.saved?'进度保存在本机浏览器':'当前浏览器暂不支持存档','保留故事、贝币和收藏。重新打开从椰香码头出发。','重来 ›',confirmReset);
 s+='<p class="fine" style="margin-top:1em">萤湾是一座虚构的水市。灵感来自安帕瓦的河岸木铺、船上小吃和夜游赏萤。</p>'
 }
@@ -54,4 +57,4 @@ panel.querySelectorAll('.row').forEach(el=>el.onclick=()=>{clickNote();actions[+
 if(which===1)drawMap();clickNote()
 }
 
-export function confirmReset(){say(get('captain'),'要从头逛一次水市吗？现有的归潮灯进度、风味册和贝币都会重置。',[['确定重新开始',()=>{store.state=initial();for(let key in shows)delete shows[key];save();dismiss();stopPath();moor(landings[2],false);P.y=208;P.dir='d';runtime.night=0;session.dayLocked=false;camera(true);notice('新的一天，开市啦！')}]])}
+export function confirmReset(){say(get('captain'),'要从头逛一次水市吗？现有的归潮灯进度、风味册、贝币和亲手营造的地形都会重置。',[['确定重新开始',()=>{store.state=initial();resetTerrain();for(let key in shows)delete shows[key];save();dismiss();stopPath();moor(landings[2],false);P.y=208;P.dir='d';runtime.night=0;session.dayLocked=false;camera(true);notice('新的一天，开市啦！')}]])}

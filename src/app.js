@@ -3,6 +3,7 @@
 import { music } from './audio/audio.js';
 import { advanceClock, t } from './core/clock.js';
 import { HH, WW, clamp, mix } from './core/math.js';
+import { createRuntime } from './engine/runtime.js';
 import { resize, viewport } from './engine/viewport.js';
 import { installCommands } from './game/commands.js';
 import { endFrame, finishNight, floatWish } from './game/finale.js';
@@ -11,13 +12,14 @@ import { talk } from './game/interactions.js';
 import { drawPan, drumTick } from './game/minigames.js';
 import { runtime, session } from './game/session.js';
 import { save, store } from './game/state.js';
+import { hydrateTerrain, terrain } from './game/terrain.js';
 import { lightScene } from './render/lighting.js';
 import { dismiss, release } from './ui/dialog.js';
 import { $ } from './ui/dom.js';
 import { hud } from './ui/hud.js';
 import { icons, paintIcon } from './ui/icons.js';
 import { sparkles } from './world/animated.js';
-import { camera } from './world/camera.js';
+import { camera, panTerrainCamera } from './world/camera.js';
 import { life, move, nearestAction } from './world/controller.js';
 import { drawMarkers } from './world/markers.js';
 import { world } from './world/renderer.js';
@@ -29,6 +31,13 @@ export async function bootstrap() {
   const startBtnLabel = $('startBtnLabel');
   let previous = 0;
   let hudAt = 0;
+  const engine = createRuntime();
+  engine.provide('terrain', terrain);
+  engine.use(terrain);
+  engine.on('terrain:change', (info) => {
+    const count = $('buildCount');
+    if (count) count.textContent = info.total;
+  });
 
   installCommands({ talk, finishNight, dismiss });
 
@@ -65,6 +74,7 @@ export async function bootstrap() {
   function tick(now) {
     const delta = advanceClock(now, previous);
     previous = now;
+    engine.update(delta);
     runtime.frame += 1;
     if (!session.mode) {
       if (session.cut < 0) {
@@ -86,6 +96,8 @@ export async function bootstrap() {
     if (session.cut >= 0) {
       viewport.CX = mix(viewport.CX, clamp(1890 - session.cut * 11.5 - viewport.W / 2, 0, WW - viewport.W), delta * 2.3);
       viewport.CY = mix(viewport.CY, clamp(196 + session.cut * 3 - viewport.H / 2, 0, HH - viewport.H), delta * 2.5);
+    } else if (session.mode === 'terrain') {
+      panTerrainCamera(delta);
     } else {
       camera();
     }
@@ -111,6 +123,7 @@ export async function bootstrap() {
     icons();
     paintIcon($('speaker'), 'off');
     prepare();
+    hydrateTerrain();
     runtime.night = clamp((store.state.day - 1060) / 65, 0, 1);
     camera(true);
     save();

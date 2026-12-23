@@ -21,6 +21,10 @@ export const session = {
   speaker: null,
   bookPage: 0,
   dayLocked: false,
+  terrainTool: 'plank',
+  terrainHover: null,
+  terrainCamX: 0,
+  terrainPointer: null,
 };
 
 // Mutable render/loading runtime. Kept separate from save data for easy resets and tests.

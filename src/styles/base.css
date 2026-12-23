@@ -44,9 +44,11 @@ button:active{filter:brightness(.92)}
 #tr .frame{width:3em;height:2.95em}
 #tr #money{padding:0 .9em;gap:.36em;width:auto}
 #coin{font:800 1.25em monospace;color:#ffe890}
-#goal{display:flex;align-items:center;gap:.45em;font-weight:700;font-size:.95em;line-height:1.5;padding:.35em .9em .35em .52em;color:#fff2c7;background:#251f2bea;border:2px solid #41232c;box-shadow:0 2px 0 #24172755,inset 0 0 0 1px #b6784a;border-radius:5px;text-shadow:0 2px #23172b}
-#goal .icon{width:1.8em;height:1.8em}
+#goal,#build{display:flex;align-items:center;gap:.45em;font-weight:700;font-size:.95em;line-height:1.5;padding:.35em .9em .35em .52em;color:#fff2c7;background:#251f2bea;border:2px solid #41232c;box-shadow:0 2px 0 #24172755,inset 0 0 0 1px #b6784a;border-radius:5px;text-shadow:0 2px #23172b}
+#goal .icon,#build .icon{width:1.8em;height:1.8em}
 #done{font:bold 1em monospace;color:var(--gold)}
+#build{background:#1b3a3bea;box-shadow:0 2px 0 #11282b80,inset 0 0 0 1px #7cc4b2;color:#e3fff2}
+#buildCount{font:bold 1em monospace;color:#a9efdc}
 kbd{background:#ffdaa0;color:#42252a;display:inline-flex;justify-content:center;align-items:center;min-width:1.64em;height:1.63em;padding:0 .22em;font:800 .92em/1.1 monospace;border-radius:.2em;box-shadow:inset 0 -3px #cb8b56,0 1px #2c1921;text-shadow:none}
 #action,#sail,#south{gap:.65em;background:#183e3b;padding:.65em 1.12em;font-size:1.08em;letter-spacing:.045em}
 #action{background:#342332;min-height:3em}

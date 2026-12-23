@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#173235"><meta name="version" content="0.1.0"><meta name="author" content="无极Ayaya"><title>萤湾水市 · 归潮夜</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#173235"><meta name="version" content="0.2.0"><meta name="author" content="无极Ayaya"><title>萤湾水市 · 归潮夜</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%231b393c%27/%3E%3Cpath d=%27M32 9c8 11 12 17 12 25a12 12 0 0 1-24 0c0-8 4-14 12-25Z%27 fill=%27%23ffca70%27/%3E%3Cpath d=%27M32 24c4 6 6 9 6 13a6 6 0 0 1-12 0c0-4 2-9 6-13Z%27 fill=%27%23fff3bd%27/%3E%3C/svg%3E">
 </head>
 <body><main id="stage" class="starting">
@@ -9,6 +9,7 @@
 <div id="tl" class="hud">
 <button id="location" class="frame" title="切换白天和夜市（T）"><canvas class="icon" id="clock" width="32" height="32"></canvas><span><b>萤湾水市</b><small><span id="area">椰香码头</span><i></i><span id="time">16:20</span></small></span></button>
 <button id="goal" title="查看归潮夜的故事与指引"><canvas class="icon" data-art="lamp"></canvas><span id="goalText">归潮灯</span><span id="done">0 / 3</span></button>
+<button id="build" title="潮间营造：亲手改变河面地形（B）" aria-controls="buildBar" aria-expanded="false"><canvas class="icon" data-art="build"></canvas><span>潮间营造</span><span id="buildCount">0</span></button>
 </div>
 <div id="tr" class="hud">
 <button id="money" class="frame" title="贝币与风物收藏"><canvas class="icon" data-art="shell"></canvas><span id="coin">36</span></button>
@@ -16,11 +17,26 @@
 <button id="sound" class="frame" title="开启音乐和水声（V）" aria-label="声音"><canvas class="icon" id="speaker"></canvas></button>
 <button id="full" class="frame" title="全屏（F）" aria-label="全屏"><canvas class="icon" data-art="full"></canvas></button>
 </div>
-<div id="bl" class="hud"><button id="guide"><kbd>WASD</kbd> 移动 <i></i><kbd>E</kbd> 交互 <i></i><kbd>M</kbd> 手记</button></div>
+<div id="bl" class="hud"><button id="guide"><kbd>WASD</kbd> 移动 <i></i><kbd>E</kbd> 交互 <i></i><kbd>M</kbd> 手记 <i></i><kbd>B</kbd> 营造</button></div>
 <div id="bc" class="hud"><button id="action" class="frame"><kbd id="actKey">E</kbd><canvas id="actIcon" class="icon"></canvas><strong id="actText">登船游市</strong></button></div>
 <div id="br" class="hud"><button id="south" class="frame" title="南岸游笺（N）"><canvas data-art="flower" class="icon"></canvas>南岸游笺</button><button id="sail" class="frame" hidden><canvas data-art="boat" class="icon"></canvas><span id="cruiseText">听风巡游</span></button></div>
 <div id="wish" hidden></div><div id="tip" hidden></div><div id="toast" role="status"></div><div id="joy"><span></span></div>
 <div id="veil" hidden><section role="dialog" aria-modal="true" aria-label="水市" id="panel" class="paper"></section></div>
+<section id="buildBar" class="build-ui" role="region" aria-label="潮间营造工具栏" hidden>
+<div class="build-top">
+<div class="build-copy"><p class="build-kicker"><span>潮间营造</span><i>·</i><b id="buildStatus">等待落笔</b></p><p id="buildHint">在两岸浅水带点按或拖动落笔；河心主航道留给来往的船。</p></div>
+<div class="build-actions"><div class="build-pan" role="group" aria-label="平移视野"><button id="buildWest" class="build-btn" type="button" title="向西平移视野（A / ←）" aria-label="向西平移视野">◀ 西</button><button id="buildEast" class="build-btn" type="button" title="向东平移视野（D / →）" aria-label="向东平移视野">东 ▶</button></div><button id="buildDone" class="build-btn primary" type="button">完成 <kbd>Esc</kbd></button></div>
+</div>
+<div class="build-tools" role="group" aria-label="地形工具">
+<button class="build-btn build-tool active" data-tool="plank" type="button" aria-pressed="true"><canvas class="icon" data-art="plank"></canvas><b>木栈</b><kbd>1</kbd></button>
+<button class="build-btn build-tool" data-tool="lotus" type="button" aria-pressed="false"><canvas class="icon" data-art="lotus"></canvas><b>莲田</b><kbd>2</kbd></button>
+<button class="build-btn build-tool" data-tool="erase" type="button" aria-pressed="false"><canvas class="icon" data-art="erase"></canvas><b>拆除</b><kbd>3</kbd></button>
+<span class="build-divider" aria-hidden="true"></span>
+<button id="buildUndo" class="build-btn" type="button" disabled>撤销 <kbd>Z</kbd></button>
+<button id="buildClear" class="build-btn" type="button" disabled>清空</button>
+<span id="buildStats" class="build-stats" aria-live="polite">木栈 0 · 莲田 0</span>
+</div>
+</section>
 <section id="startScreen" role="dialog" aria-modal="true" aria-labelledby="startTitle" aria-describedby="startLede" aria-busy="true">
 <div class="start-fireflies" aria-hidden="true">
 <i style="--x:64%;--y:23%;--s:4px;--dx:14px;--dy:20px;--t:9s;--d:-2s"></i><i style="--x:84%;--y:30%;--s:3px;--dx:-12px;--dy:16px;--t:11s;--d:-6s"></i><i style="--x:76%;--y:66%;--s:5px;--dx:10px;--dy:-18px;--t:10s;--d:-4s"></i><i style="--x:90%;--y:78%;--s:3px;--dx:-14px;--dy:-14px;--t:8s;--d:-1s"></i><i style="--x:58%;--y:74%;--s:3px;--dx:16px;--dy:-12px;--t:12s;--d:-8s"></i><i style="--x:92%;--y:18%;--s:4px;--dx:-10px;--dy:18px;--t:10s;--d:-3s"></i><i style="--x:70%;--y:44%;--s:3px;--dx:12px;--dy:-20px;--t:13s;--d:-7s"></i><i style="--x:48%;--y:28%;--s:3px;--dx:16px;--dy:14px;--t:9.5s;--d:-5s"></i><i style="--x:80%;--y:86%;--s:4px;--dx:-8px;--dy:-18px;--t:11s;--d:-2.5s"></i><i style="--x:36%;--y:70%;--s:3px;--dx:12px;--dy:-16px;--t:12.5s;--d:-9s"></i><i style="--x:28%;--y:22%;--s:3px;--dx:14px;--dy:18px;--t:10.5s;--d:-6.5s"></i><i style="--x:64%;--y:88%;--s:3px;--dx:-12px;--dy:-14px;--t:9s;--d:-4.5s"></i>
@@ -123,7 +139,7 @@
 </section>
 </main>
 <footer id="siteFooter" class="site-footer" aria-label="作者版权声明">
-<p class="footer-copyright">© 2026 <strong class="footer-author">无极Ayaya</strong> · 保留所有权利 <span class="footer-separator" aria-hidden="true">·</span> 萤湾水市 <span class="footer-version" title="当前版本">v0.1</span></p>
+<p class="footer-copyright">© 2026 <strong class="footer-author">无极Ayaya</strong> · 保留所有权利 <span class="footer-separator" aria-hidden="true">·</span> 萤湾水市 <span class="footer-version" title="当前版本">v0.2</span></p>
 <p class="footer-contact"><span class="footer-label">邮箱</span><a href="mailto:lzytttttt@gmail.com" aria-label="发送邮件至 lzytttttt@gmail.com">lzytttttt@gmail.com</a><span class="footer-separator" aria-hidden="true">·</span><a href="https://github.com/lzytttttt" target="_blank" rel="noopener noreferrer" aria-label="访问无极Ayaya的 GitHub 个人主页">GitHub 个人主页</a></p>
 </footer>
 <script type="module" src="/src/main.js"></script>

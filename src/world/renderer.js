@@ -14,6 +14,7 @@ import { airAndWater } from './ambient.js';
 import { fanDancer, overActors, underActors } from './animated.js';
 import { BG, Docks, FG, boats, dancerState, fixed, locals, people, puffs, span } from './registries.js';
 import { water } from './scenery.js';
+import { drawTerrainCursor, drawTerrainLayer, drawTerrainLife } from './terrain-view.js';
 import { visible } from './visibility.js';
 export function actors(){
 let a=[...people,...locals,...fixed,...dancerState.frame];if(!player.aboard)a.push(player);
@@ -53,6 +54,7 @@ alpha(player.aboard&&abs(player.x-1100)<100&&player.y>323?.49:1,()=>viewLayer(FG
 viewLayer(Docks,320,410);viewLayer(span,120,416);
 for(let p of puffs)if(visible(p.x,20)&&p.y>viewport.CY-5)steam(p.x,p.y,p.x);
 }else viewLayer(span,394,416);
-underActors();actors();overActors();
+drawTerrainLayer();drawTerrainLife();
+underActors();actors();overActors();drawTerrainCursor();
 g.restore()
 }

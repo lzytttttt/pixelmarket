@@ -469,6 +469,64 @@ async function waitStartReady(page) {
   });
 }
 
+async function terrainState(page) {
+  return page.evaluate(() => {
+    const r2 = (n) => Math.round(n * 100) / 100;
+    const bar = document.getElementById('buildBar');
+    const stage = document.getElementById('stage');
+    const tl = document.getElementById('tl');
+    const rect = bar ? bar.getBoundingClientRect() : null;
+    const buttons = [...document.querySelectorAll('#buildBar button')].map((b) => {
+      const r = b.getBoundingClientRect();
+      return {
+        text: b.innerText.replace(/\s+/g, ' ').trim(),
+        tool: b.dataset.tool || null,
+        active: b.classList.contains('active'),
+        pressed: b.getAttribute('aria-pressed'),
+        disabled: b.disabled,
+        width: r2(r.width),
+        height: r2(r.height),
+        left: r2(r.left),
+        right: r2(r.right),
+        top: r2(r.top),
+        bottom: r2(r.bottom),
+        visible: r.width > 0 && r.height > 0,
+      };
+    });
+    return {
+      modeClass: stage.className,
+      barHidden: bar.hidden,
+      barRect: rect ? { x: r2(rect.x), y: r2(rect.y), width: r2(rect.width), height: r2(rect.height), bottom: r2(rect.bottom) } : null,
+      hudVisibility: tl ? getComputedStyle(tl).visibility : null,
+      status: document.getElementById('buildStatus')?.textContent?.trim() ?? null,
+      stats: document.getElementById('buildStats')?.textContent?.trim() ?? null,
+      hint: document.getElementById('buildHint')?.textContent?.trim() ?? null,
+      buildCount: document.getElementById('buildCount')?.textContent?.trim() ?? null,
+      undoDisabled: document.getElementById('buildUndo')?.disabled ?? null,
+      clearDisabled: document.getElementById('buildClear')?.disabled ?? null,
+      buttons,
+      scrollWidth: document.documentElement.scrollWidth,
+      innerWidth,
+      innerHeight,
+    };
+  });
+}
+
+/** 按源码中的浅水带坐标与镜头模型把格子中心换算为浏览器坐标（用于真实鼠标/触屏输入）。 */
+async function terrainPoint(page, cx, cy, { camX, camY, viewW, viewH }) {
+  const box = await page.evaluate(() => {
+    const c = document.getElementById('game');
+    const r = c.getBoundingClientRect();
+    return { x: r.x, y: r.y, width: r.width, height: r.height };
+  });
+  const wx = 36 + cx * 24 + 12;
+  const wy = 216 + cy * 24 + 12;
+  return {
+    x: box.x + ((wx - Math.round(camX)) / viewW) * box.width,
+    y: box.y + ((wy - Math.round(camY)) / viewH) * box.height,
+  };
+}
+
 async function waitOverlayHidden(page, timeout = 5000) {
   await page.waitForFunction(() => {
     const start = document.getElementById('startScreen');
@@ -831,9 +889,9 @@ async function runDesktop(browser, baseUrl) {
       startLayout.footer.text.includes('© 2026') &&
       startLayout.footer.text.includes('无极Ayaya') &&
       startLayout.footer.text.includes('保留所有权利') &&
-      startLayout.footer.text.includes('v0.1') &&
+      startLayout.footer.text.includes('v0.2') &&
       startLayout.footer.text.includes('lzytttttt@gmail.com'),
-    '版权声明包含 © 2026、无极Ayaya、保留所有权利、萤湾水市 v0.1 与作者邮箱',
+    '版权声明包含 © 2026、无极Ayaya、保留所有权利、萤湾水市 v0.2 与作者邮箱',
     startLayout.footer,
   );
   check(
@@ -920,6 +978,197 @@ async function runDesktop(browser, baseUrl) {
   check('desktop.game.canvas.size', day.width === DESKTOP.canvas[0] && day.height === DESKTOP.canvas[1], DESKTOP.canvas, [day.width, day.height]);
   check('desktop.game.canvas.length', day.length === DESKTOP.canvas[0] * DESKTOP.canvas[1] * 4, DESKTOP.canvas[0] * DESKTOP.canvas[1] * 4, day.length);
   check('desktop.game.canvas.nonblank', day.meanLumaAvg > 20 && day.frames[0].maxLuma >= 200, 'meanLumaAvg > 20 and maxLuma >= 200', { meanLumaAvg: day.meanLumaAvg, maxLuma: day.frames[0].maxLuma });
+
+  // ---- 0.2 潮间营造：真实点击进入、拖动铺木栈、种莲田、撤销/清空与保护规则 ----
+  const buildView = { camX: 722.5, camY: 184, viewW: 635, viewH: 380 };
+  await page.locator('#build').click();
+  await page.waitForFunction(() => !document.getElementById('buildBar').hidden, { timeout: 3000 });
+  await page.waitForTimeout(250);
+  const terrainOpen = await terrainState(page);
+  evidence.terrainOpen = terrainOpen;
+  check(
+    'desktop.terrain.open',
+    terrainOpen.barHidden === false &&
+      terrainOpen.modeClass.includes('building') &&
+      terrainOpen.hudVisibility === 'hidden' &&
+      terrainOpen.stats === '木栈 0 · 莲田 0' &&
+      terrainOpen.buildCount === '0' &&
+      terrainOpen.undoDisabled === true &&
+      terrainOpen.clearDisabled === true &&
+      terrainOpen.buttons.filter((b) => b.tool).length === 3 &&
+      terrainOpen.buttons.find((b) => b.tool === 'plank')?.active === true,
+    '营造图展开、HUD 隐藏、初始为木栈工具且撤销/清空禁用',
+    terrainOpen,
+  );
+  await takeScreenshot(page, 'terrain-empty.png', 1440, 900);
+
+  const dragStart = await terrainPoint(page, 36, 0, buildView);
+  const dragEnd = await terrainPoint(page, 38, 0, buildView);
+  await page.mouse.move(dragStart.x, dragStart.y);
+  await page.mouse.down();
+  await page.mouse.move(dragEnd.x, dragEnd.y, { steps: 12 });
+  await page.mouse.up();
+  await page.waitForTimeout(120);
+  const afterDrag = await terrainState(page);
+  const afterDragStorage = await readStorage(page);
+  const dragCells = afterDragStorage.parsed?.terrain?.cells || {};
+  evidence.terrainDrag = { state: afterDrag, cells: dragCells };
+  check(
+    'desktop.terrain.dragPlanks',
+    afterDrag.stats === '木栈 3 · 莲田 0' &&
+      afterDrag.buildCount === '3' &&
+      afterDrag.undoDisabled === false &&
+      dragCells['36,0'] === 'plank' &&
+      dragCells['37,0'] === 'plank' &&
+      dragCells['38,0'] === 'plank' &&
+      Object.keys(dragCells).length === 3,
+    { stats: '木栈 3 · 莲田 0', cells: ['36,0', '37,0', '38,0'] },
+    { stats: afterDrag.stats, cells: dragCells },
+  );
+
+  await page.keyboard.press('z');
+  await page.waitForTimeout(100);
+  const afterUndo = await terrainState(page);
+  check(
+    'desktop.terrain.undoStroke',
+    afterUndo.stats === '木栈 0 · 莲田 0' && afterUndo.buildCount === '0' && afterUndo.undoDisabled === true,
+    '一次拖动作为一笔撤销：回到木栈 0、撤销禁用',
+    { stats: afterUndo.stats, undoDisabled: afterUndo.undoDisabled },
+  );
+
+  for (const cy of [0, 1]) {
+    const from = await terrainPoint(page, 36, cy, buildView);
+    const to = await terrainPoint(page, 38, cy, buildView);
+    await page.mouse.move(from.x, from.y);
+    await page.mouse.down();
+    await page.mouse.move(to.x, to.y, { steps: 12 });
+    await page.mouse.up();
+  }
+  await page.locator('.build-tool[data-tool="lotus"]').click();
+  await page.waitForTimeout(80);
+  const lotusSelected = await terrainState(page);
+  check(
+    'desktop.terrain.toolSelect',
+    lotusSelected.buttons.find((b) => b.tool === 'lotus')?.active === true &&
+      lotusSelected.buttons.find((b) => b.tool === 'lotus')?.pressed === 'true' &&
+      lotusSelected.buttons.find((b) => b.tool === 'plank')?.active === false,
+    '点击莲田工具后 active / aria-pressed 同步切换',
+    lotusSelected.buttons.filter((b) => b.tool),
+  );
+  for (const [cx, cy] of [[29, 5], [30, 5], [29, 6], [30, 6]]) {
+    const point = await terrainPoint(page, cx, cy, buildView);
+    await page.mouse.click(point.x, point.y);
+  }
+  const built = await terrainState(page);
+  evidence.terrainBuilt = built;
+  check(
+    'desktop.terrain.buildMix',
+    built.stats === '木栈 6 · 莲田 4' && built.buildCount === '10' && built.undoDisabled === false && built.clearDisabled === false,
+    { stats: '木栈 6 · 莲田 4', buildCount: '10' },
+    { stats: built.stats, buildCount: built.buildCount },
+  );
+
+  let probe = await terrainPoint(page, 42, 0, buildView);
+  await page.mouse.move(probe.x, probe.y);
+  await page.waitForTimeout(100);
+  const protectedHint = (await terrainState(page)).hint;
+  probe = await terrainPoint(page, 38, 3, buildView);
+  await page.mouse.move(probe.x, probe.y);
+  await page.waitForTimeout(100);
+  const channelHint = (await terrainState(page)).hint;
+  check(
+    'desktop.terrain.protectedHint',
+    (protectedHint.includes('渡口') || protectedHint.includes('船')) && channelHint.includes('主航道'),
+    { protected: '含渡口/船', channel: '含主航道' },
+    { protectedHint, channelHint },
+  );
+  await page.mouse.click(probe.x, probe.y);
+  await page.waitForTimeout(100);
+  const afterBlocked = await terrainState(page);
+  check(
+    'desktop.terrain.blockedUnchanged',
+    afterBlocked.stats === '木栈 6 · 莲田 4' && afterBlocked.buildCount === '10',
+    { stats: '木栈 6 · 莲田 4' },
+    { stats: afterBlocked.stats, hint: afterBlocked.hint },
+  );
+
+  probe = await terrainPoint(page, 31, 5, buildView);
+  await page.mouse.move(probe.x, probe.y);
+  await page.waitForFunction(() => !document.getElementById('toast').classList.contains('visible'), { timeout: 4000 });
+  await page.waitForTimeout(280);
+  const hoverHint = (await terrainState(page)).hint;
+  check('desktop.terrain.hoverHint', hoverHint.includes('可营造莲田'), '悬停可营造格时显示“可营造莲田”', hoverHint);
+  await takeScreenshot(page, 'terrain-build.png', 1440, 900);
+
+  const beforeClear = await readStorage(page);
+  await page.locator('#buildClear').click();
+  await page.waitForTimeout(120);
+  const cleared = await terrainState(page);
+  check(
+    'desktop.terrain.clear',
+    cleared.stats === '木栈 0 · 莲田 0' && cleared.buildCount === '0' && cleared.clearDisabled === true && cleared.undoDisabled === false,
+    { stats: '木栈 0 · 莲田 0', undoDisabled: false },
+    { stats: cleared.stats, undoDisabled: cleared.undoDisabled, clearDisabled: cleared.clearDisabled },
+  );
+  await page.locator('#buildUndo').click();
+  await page.waitForTimeout(120);
+  const restored = await terrainState(page);
+  const afterRestore = await readStorage(page);
+  check(
+    'desktop.terrain.clearUndo',
+    restored.stats === '木栈 6 · 莲田 4' &&
+      restored.buildCount === '10' &&
+      JSON.stringify(afterRestore.parsed?.terrain) === JSON.stringify(beforeClear.parsed?.terrain),
+    '清空可撤销，地形存档与清空前一致',
+    { stats: restored.stats, sameTerrain: JSON.stringify(afterRestore.parsed?.terrain) === JSON.stringify(beforeClear.parsed?.terrain) },
+  );
+
+  await page.keyboard.press('3');
+  await page.waitForTimeout(60);
+  probe = await terrainPoint(page, 30, 6, buildView);
+  await page.mouse.click(probe.x, probe.y);
+  await page.waitForTimeout(100);
+  const afterErase = await terrainState(page);
+  check(
+    'desktop.terrain.erase',
+    afterErase.stats === '木栈 6 · 莲田 3' && afterErase.buttons.find((b) => b.tool === 'erase')?.active === true,
+    { stats: '木栈 6 · 莲田 3', activeTool: 'erase' },
+    { stats: afterErase.stats, active: afterErase.buttons.filter((b) => b.active).map((b) => b.tool) },
+  );
+  await page.keyboard.press('z');
+  await page.waitForTimeout(100);
+  const afterEraseUndo = await terrainState(page);
+  check(
+    'desktop.terrain.eraseUndo',
+    afterEraseUndo.stats === '木栈 6 · 莲田 4' && afterEraseUndo.buildCount === '10',
+    { stats: '木栈 6 · 莲田 4' },
+    { stats: afterEraseUndo.stats },
+  );
+
+  await page.locator('#buildDone').click();
+  await page.waitForFunction(() => document.getElementById('buildBar').hidden && !document.getElementById('stage').classList.contains('building'), { timeout: 3000 });
+  await page.waitForTimeout(1100);
+  const closed = await terrainState(page);
+  const closedHud = await hudState(page);
+  check(
+    'desktop.terrain.close',
+    closed.barHidden === true && closed.hudVisibility === 'visible' && closed.buildCount === '10' && closedHud.area === '椰香码头',
+    { barHidden: true, hudVisible: true, buildCount: '10', area: '椰香码头' },
+    { barHidden: closed.barHidden, hudVisibility: closed.hudVisibility, buildCount: closed.buildCount, area: closedHud.area },
+  );
+  await page.keyboard.press('b');
+  await page.waitForFunction(() => !document.getElementById('buildBar').hidden, { timeout: 3000 });
+  const keyboardOpened = await terrainState(page);
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(() => document.getElementById('buildBar').hidden && !document.getElementById('stage').classList.contains('building'), { timeout: 3000 });
+  const keyboardClosed = await terrainState(page);
+  check(
+    'desktop.terrain.keyboardToggle',
+    keyboardOpened.barHidden === false && keyboardOpened.buildCount === '10' && keyboardClosed.barHidden === true && keyboardClosed.modeClass === '' && keyboardClosed.buildCount === '10',
+    { openByB: true, closeByEscape: true, buildCount: '10' },
+    { openByB: !keyboardOpened.barHidden, closeByEscape: keyboardClosed.barHidden, buildCount: keyboardClosed.buildCount },
+  );
+  await page.waitForTimeout(1100);
 
   // ---- 用鼠标 hover 找到开始位置附近的岚叔，再真实点击触发走位与对话 ----
   const guesses = await captainGuessPoints(page);
@@ -1223,6 +1472,54 @@ async function runDesktop(browser, baseUrl) {
   const afterRestartStorage = await readStorage(page);
   check('desktop.reload.storage.unchangedAfterRestart', afterRestartStorage.raw === beforeReload.raw, 'localStorage raw JSON unchanged', { equal: afterRestartStorage.raw === beforeReload.raw });
   evidence.desktopStorageFinal = afterRestartStorage;
+  const reloadedTerrain = await terrainState(page);
+  const reloadedCells = afterRestartStorage.parsed?.terrain?.cells || {};
+  check(
+    'desktop.reload.terrain.persisted',
+    reloadedTerrain.buildCount === '10' &&
+      reloadedTerrain.undoDisabled === true &&
+      Object.keys(reloadedCells).length === 10 &&
+      reloadedCells['36,0'] === 'plank' &&
+      reloadedCells['30,6'] === 'lotus',
+    { buildCount: '10', cells: 10, samples: { '36,0': 'plank', '30,6': 'lotus' } },
+    { buildCount: reloadedTerrain.buildCount, cells: Object.keys(reloadedCells).length, samples: { '36,0': reloadedCells['36,0'], '30,6': reloadedCells['30,6'] } },
+  );
+
+  const walkTarget = await terrainPoint(page, 38, 0, { camX: 722.5, camY: 37, viewW: 635, viewH: 380 });
+  await page.mouse.click(walkTarget.x, walkTarget.y);
+  try {
+    await page.waitForFunction(() => document.getElementById('area').textContent.trim() === '潮间木栈', { timeout: 6000 });
+  } catch {
+    /* 失败时由下方断言记录实际区域 */
+  }
+  const walked = await hudState(page);
+  evidence.terrainWalk = { target: walkTarget, hud: walked };
+  check('desktop.terrain.walkable', walked.area === '潮间木栈' && walked.startHidden === true, '点击木栈后角色可走上去，区域名显示“潮间木栈”', walked.area);
+  await takeScreenshot(page, 'terrain-walk.png', 1440, 900);
+
+  await page.keyboard.press('m');
+  await page.waitForFunction(() => document.querySelector('#panel h2')?.textContent.trim() === '水市手记', { timeout: 3000 });
+  await page.locator('#panel .tabs .tab', { hasText: '怎么玩' }).click();
+  await page.waitForTimeout(150);
+  const guideBook = await bookState(page);
+  check('desktop.book.guide.build', guideBook.rows.some((row) => row.includes('B 潮间营造')), '怎么玩页签包含“B 潮间营造”入口', guideBook.rows);
+  await page.locator('#panel .row', { hasText: '重来' }).click();
+  await page.waitForFunction(() => [...document.querySelectorAll('#panel .responses button')].some((b) => b.textContent.includes('确定重新开始')), { timeout: 3000 });
+  await page.locator('#panel .responses button', { hasText: '确定重新开始' }).click();
+  await page.waitForFunction(() => document.getElementById('veil').hidden && document.getElementById('buildCount').textContent.trim() === '0', { timeout: 3000 });
+  const resetStorage = await readStorage(page);
+  const resetTerrainState = await terrainState(page);
+  check(
+    'desktop.terrain.reset',
+    !!resetStorage.parsed &&
+      resetStorage.parsed.cake === false &&
+      !!resetStorage.parsed.terrain &&
+      Object.keys(resetStorage.parsed.terrain.cells || {}).length === 0 &&
+      resetTerrainState.buildCount === '0' &&
+      resetTerrainState.stats === '木栈 0 · 莲田 0',
+    '手记“重来”会同时清空地形与故事进度',
+    { cake: resetStorage.parsed?.cake, terrain: resetStorage.parsed?.terrain, buildCount: resetTerrainState.buildCount, stats: resetTerrainState.stats },
+  );
 
   evidence.durationUntilDesktopEndMs = elapsedMs();
   await context.close();
@@ -1325,7 +1622,7 @@ async function runMobile(browser, baseUrl) {
     layout.footer.visible &&
       layout.footer.text.includes('© 2026') &&
       layout.footer.text.includes('无极Ayaya') &&
-      layout.footer.text.includes('v0.1') &&
+      layout.footer.text.includes('v0.2') &&
       layout.footer.text.includes('lzytttttt@gmail.com') &&
       layout.footer.links.length === 2 &&
       layout.footer.links[0].href === 'mailto:lzytttttt@gmail.com' &&
@@ -1386,6 +1683,58 @@ async function runMobile(browser, baseUrl) {
   check('mobile.game.canvas.size', mday.width === MOBILE.canvas[0] && mday.height === MOBILE.canvas[1], MOBILE.canvas, [mday.width, mday.height]);
   check('mobile.game.canvas.length', mday.length === MOBILE.canvas[0] * MOBILE.canvas[1] * 4, MOBILE.canvas[0] * MOBILE.canvas[1] * 4, mday.length);
   check('mobile.game.canvas.nonblank', mday.meanLumaAvg > 20 && mday.frames[0].maxLuma >= 200, 'meanLumaAvg > 20 and maxLuma >= 200', { meanLumaAvg: mday.meanLumaAvg, maxLuma: mday.frames[0].maxLuma });
+
+  // ---- 0.2 潮间营造：触屏入口、工具条不溢出与点按落笔 ----
+  check('mobile.terrain.entryVisible', await page.locator('#build').isVisible(), '移动端 HUD 显示潮间营造入口', true);
+  await page.locator('#build').tap();
+  await page.waitForFunction(() => !document.getElementById('buildBar').hidden, { timeout: 3000 });
+  await page.waitForTimeout(250);
+  const mobileTerrainOpen = await terrainState(page);
+  evidence.terrainOpen = mobileTerrainOpen;
+  const buttonsInViewport = mobileTerrainOpen.buttons.every(
+    (b) => b.visible && b.left >= 0 && b.right <= 390 && b.top >= 0 && b.bottom <= mobileTerrainOpen.barRect.bottom + 0.5 && b.height >= 38,
+  );
+  check(
+    'mobile.terrain.toolbar',
+    mobileTerrainOpen.barHidden === false &&
+      mobileTerrainOpen.modeClass.includes('building') &&
+      mobileTerrainOpen.scrollWidth === 390 &&
+      mobileTerrainOpen.barRect.x >= 0 &&
+      mobileTerrainOpen.barRect.x + mobileTerrainOpen.barRect.width <= 390 &&
+      mobileTerrainOpen.barRect.bottom <= 844 &&
+      buttonsInViewport &&
+      mobileTerrainOpen.buttons.filter((b) => b.tool).length === 3,
+    '移动端营造工具条不横向溢出，所有按钮完整可见且触控高度≥38px',
+    { barRect: mobileTerrainOpen.barRect, scrollWidth: mobileTerrainOpen.scrollWidth, buttons: mobileTerrainOpen.buttons },
+  );
+  const mobilePoint = await terrainPoint(page, 38, 1, { camX: 891.5, camY: 184, viewW: 297, viewH: 602 });
+  await page.touchscreen.tap(mobilePoint.x, mobilePoint.y);
+  await page.waitForTimeout(200);
+  const mobileBuilt = await terrainState(page);
+  const mobileStorage = await readStorage(page);
+  evidence.terrainTap = { point: mobilePoint, state: mobileBuilt, storage: mobileStorage.parsed?.terrain };
+  check(
+    'mobile.terrain.tapPlace',
+    mobileBuilt.stats === '木栈 1 · 莲田 0' &&
+      mobileBuilt.buildCount === '1' &&
+      mobileStorage.parsed?.terrain?.cells?.['38,1'] === 'plank',
+    { stats: '木栈 1 · 莲田 0', cell: 'plank' },
+    { stats: mobileBuilt.stats, cell: mobileStorage.parsed?.terrain?.cells?.['38,1'] },
+  );
+  await takeScreenshot(page, 'terrain-mobile.png', 390, 844);
+  await page.locator('#buildDone').tap();
+  await page.waitForFunction(() => document.getElementById('buildBar').hidden, { timeout: 3000 });
+  await page.waitForTimeout(250);
+  const mobileClosed = await terrainState(page);
+  check(
+    'mobile.terrain.close',
+    mobileClosed.barHidden === true &&
+      !mobileClosed.modeClass.includes('building') &&
+      mobileClosed.hudVisibility === 'visible' &&
+      mobileClosed.buildCount === '1',
+    { barHidden: true, hudVisibility: 'visible', buildCount: '1' },
+    { barHidden: mobileClosed.barHidden, modeClass: mobileClosed.modeClass, hudVisibility: mobileClosed.hudVisibility, buildCount: mobileClosed.buildCount },
+  );
 
   await context.close();
   runtime.mobileContext = null;

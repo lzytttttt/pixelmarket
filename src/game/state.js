@@ -16,6 +16,7 @@ export const initial = () => ({
   visits: [],
   day: 980,
   ride: false,
+  terrain: { version: 1, cells: {} },
 });
 
 export const store = { state: initial(), saved: false };
